@@ -8,12 +8,11 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "LinHT Side Buttons")
+		(title "VHF/UHF handheld side buttons")
 		(date "2026-09-14")
 		(rev "A")
-		(company "M17 Foundation")
-		(comment 1 "Side PCB with two buttons for the LinHT handheld transceiver")
-		(comment 2 "Vlastimil OK5VAS, Wojciech SP5WWP, Andy OE3ANC")
+		(company "")
+		(comment 1 "Side PCB with two buttons")
 	)
 	(layers
 		(0 "F.Cu" signal)

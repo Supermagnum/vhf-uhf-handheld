@@ -11,9 +11,8 @@
 		(title "VHF/UHF handheld")
 		(date "2026-12-01")
 		(rev "D")
-		(company "M17 Foundation")
+		(company "")
 		(comment 1 "Linux-based SDR Handheld Transceiver")
-		(comment 2 "Vlastimil OK5VAS, Wojciech SP5WWP, Andy OE3ANC")
 	)
 	(layers
 		(0 "F.Cu" jumper)
@@ -271444,18 +271443,6 @@
 		(at 103.4475 122.68 90)
 		(layer "B.SilkS")
 		(uuid "13fc31ff-0ec4-49d0-8f0a-1d7c922be72f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.125)
-			)
-			(justify bottom mirror)
-		)
-	)
-	(gr_text "Vlastimil OK5VAS\nWojciech SP5WWP\nAndreas OE3ANC"
-		(at 140.025 127.8 270)
-		(layer "B.SilkS")
-		(uuid "1e1826c9-3bf8-44e2-9252-ff9f0b7e4640")
 		(effects
 			(font
 				(size 1 1)

@@ -8,8 +8,7 @@
 		(title "VHF/UHF handheld")
 		(date "2026-09-14")
 		(rev "A")
-		(company "M17 Foundation")
-		(comment 1 "Author: Vlastimil OK5VAS, Wojciech SP5WWP, Andy OE3ANC")
+		(company "")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x01"

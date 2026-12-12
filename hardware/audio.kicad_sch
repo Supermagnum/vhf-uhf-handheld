@@ -8,8 +8,7 @@
 		(title "VHF/UHF handheld")
 		(date "2026-12-01")
 		(rev "D")
-		(company "M17 Foundation")
-		(comment 1 "Author: Wojciech SP5WWP, Andy OE3ANC, Vlastimil OK5VAS")
+		(company "")
 	)
 	(lib_symbols
 		(symbol "Audio:TLV320AIC3100"

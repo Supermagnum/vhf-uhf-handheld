@@ -8,7 +8,7 @@
 		(title "VHF/UHF handheld — Wi-Fi / Bluetooth")
 		(date "2026-12-12")
 		(rev "D+")
-		(company "M17 Foundation")
+		(company "")
 		(comment 1 "LBES5PL2EL / IW612 — schematic only")
 	)
 	(lib_symbols
