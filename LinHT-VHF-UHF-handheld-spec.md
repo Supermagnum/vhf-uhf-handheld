@@ -22,6 +22,7 @@ Status: draft, 12 December 2026. Dimensions are not fixed yet; this file records
 | Enclosure | CNC-machined aluminium, anodized, sealed | Heat sink for the PA, waterproof, EMI shield |
 | Antennas | All external: main VHF/UHF, Bluetooth/Wi-Fi, GNSS | The metal chassis blocks internal antennas |
 | Charger IC | **BQ25792** (as on LinHT), **2S** Li-ion/Li-Po | PROG sets 2S; pack nominal **7.4 V**, charge to **8.4 V** |
+| Battery | **LP713580** 2S **7.4 V** / **2500 mAh** | Flat pouch pack; **7.1 × 35.0 × 80.0 mm** (T × W × L); matches BQ25792 2S charge path |
 
 ---
 
@@ -122,7 +123,7 @@ Profiles to support: HFP/HSP (headset voice), A2DP + AVRCP, SPP (CAT/KISS-TNC st
 - The case is large because it uses a commercially available screen (Newhaven NHD-2.4-240320AF-CSXP) and keypad (Grayhill 84LS), not the Retevis C62 donor display and keypad that LinHT uses.
 - The dual-band RF band-switching method taken from the SDR-repeater module does not fit on the existing LinHT board, so the main PCB has been enlarged (100 × 74 mm outline).
 - A better RF switching method may exist, and also a better keypad, chassis and screen, if a suitable factory can be persuaded to manufacture a dual-band version with Bluetooth and Wi-Fi.
-- **Battery bay:** pack sits in the enclosure depth or in length beyond the PCB; the PCB outline may be adjusted (outline only) to leave room. See section 6.9 for pack candidates that match the LinHT **2S / BQ25792** charger and **BT-003E** spring contacts (or a short pigtail to that connector).
+- **Battery bay:** sized for the locked **LP713580** pack (**7.1 × 35.0 × 80.0 mm**, 2S 7.4 V / 2500 mAh). Pack sits in the enclosure depth or in length beyond the PCB; the PCB outline may be adjusted (outline only) to leave room. Interface is a short pigtail to the LinHT **BT-003E** spring contacts (or solder pads). See section 6.9.
 - **Sealing:** O-ring groove between the two shells; every opening is sealed (table below).
 - **Pressure vent:** a GORE adhesive vent (VE series) so temperature and altitude changes do not stress the seals.
 - **Grounding:** mask the anodizing where the PCB ground, the SMA flanges and the gasket contact the chassis. Anodizing is an insulator.
@@ -225,23 +226,13 @@ Profiles to support: HFP/HSP (headset voice), A2DP + AVRCP, SPP (CAT/KISS-TNC st
 - **GNSS antenna:** active L1 (or L1/L5) antenna on SMA. The board needs a bias-tee with current limiting, so an antenna that shorts DC cannot damage the supply.
 - **Placement:** keep the GNSS and main SMA ports far apart, and mark them, so a GNSS antenna does not end up on the 5 W port.
 
-### 6.9 Battery pack (candidates for the new enclosure)
+### 6.9 Battery pack
 
-LinHT charger path: **BQ25792RQMR**, PROG set for **2S** (nominal **7.4 V**, charge **8.4 V**). Board connector **J2** is **JBL BT-003E** (3-way spring contact, 4.1 mm pitch SMT) — same style as the Retevis C62 pack contacts. `linht-chargerd` learns pack capacity over D-Bus; any 2S pack with PCM and enough continuous current for 5 W TX peaks is electrically in family.
+**Chosen pack:** **LP713580** (LiPol / similar) — **2S** **7.4 V** / **2500 mAh** (18.5 Wh), PCM, **7.1 × 35.0 × 80.0 mm** (T × W × L), leads ~40 mm. Needs a short pigtail or adapter to board connector **J2** (**JBL BT-003E**, 3-way spring contact, 4.1 mm pitch SMT) or solder pads.
 
-Fit limit for an internal pack: stay under the **75 mm** inside width (prefer ≤ **70 mm** for foam/tolerances). Depth and length of the case are still open; favour flat pouch packs for a thin rear bay behind/beside the 100 × 74 mm PCB.
+LinHT charger path: **BQ25792RQMR**, PROG set for **2S** (nominal **7.4 V**, charge **8.4 V**). `linht-chargerd` learns pack capacity over D-Bus. The pack sits under the **75 mm** inside width with margin; bay depth/length follow the **7.1 × 35.0 × 80.0 mm** outline behind/beside the 100 × 74 mm PCB.
 
-| Candidate | Voltage / capacity | Size (T × W × L) | Connector | Notes |
-|---|---|---|---|---|
-| **Retevis C62 OEM pack** | 7.4 V / **2000 mAh** | Slide-on C62 shell (measure sample; radio body ~58 × 35 × 121 mm with pack) | Spring contacts → **BT-003E** on PCB | Keeps LinHT mechanical/electrical interface; not IP-sealed; confirm whether the C62 shell is reused or only the cell block |
-| **LP326080** (LiPol / similar) | 7.4 V 2S / **2000 mAh** (14.8 Wh), PCM | **6.8 × 61 × 82 mm** | Leads + **JST PHR-2** (70 mm) | Fits width; needs a short pigtail or adapter to BT-003E / solder pads |
-| **ZERNE 523979-2S** | 7.4 V / **2000 mAh** | **11 × 41 × 83 mm** | Leads (order connector) | Narrow; good for a side or rear pocket |
-| **ZERNE 623879-2S** | 7.4 V / **2000 mAh** | **13 × 49 × 83 mm** | Leads (order connector) | Still under 75 mm width |
-| **ZERNE 683982-2S** | 7.4 V / **2800 mAh** | **15 × 41 × 86 mm** | Leads (order connector) | Higher capacity option |
-| **LP713580** (LiPol / similar) | 7.4 V 2S / **2500 mAh** (18.5 Wh), PCM | ~**7.1 × 35 × 80 mm** (confirm datasheet) | Leads 40 mm | Compact 2S pouch |
-| **PHILLEQU / generic 2S 18650 pack** | 7.4 V / **2000 mAh** | **~19 × 36.5 × 68 mm** | Often SM-2P / barrel — **re-terminate** | Easy to buy; must rewire to BT-003E and verify PCM current for TX |
-
-**Requirements for any pack:** 2S Li-ion/Li-Po with PCM (over-charge / over-discharge / over-current); continuous discharge ≥ radio TX current (C62-class TX ~1.6 A; design for ≥ **3 A** continuous with margin); charge current compatible with BQ25792 settings; polarity and middle contact of BT-003E must match the C62/LinHT wiring (measure a C62 pack before customising).
+**Requirements:** 2S Li-ion/Li-Po with PCM (over-charge / over-discharge / over-current); continuous discharge ≥ radio TX current (C62-class TX ~1.6 A; design for ≥ **3 A** continuous with margin); charge current compatible with BQ25792 settings; polarity and middle contact of BT-003E must match the C62/LinHT wiring (measure a C62 pack before customising).
 
 **Not suitable without redesign:** 1S (3.7 V) packs; 3S+ packs; packs wider than ~70–75 mm; packs without PCM.
 
@@ -275,7 +266,7 @@ Fit limit for an internal pack: stay under the **75 mm** inside width (prefer �
 1. Overall dimensions: width fixed at 85 mm for now (5 mm walls → 75 mm inside); length ≥ 111 mm outside for a 100 mm PCB; depth still depends on display, battery bay and VHF board. A smaller sealed 16-key keypad would allow a narrower case. Confirm 84LS behind-panel width ≤ 75 mm.
 2. Display size and interface (2.4" SPI vs. larger DSI); UI resolution for `linht-menu`.
 3. USB-C only, or an added USB-A for USB-A tokens; pocket depth (protect plug only vs. hide whole dongle).
-4. Battery pack choice among section 6.9 candidates (C62 spring pack vs flat 2S pouch + pigtail to BT-003E); final bay depth; `linht-chargerd` capacity learning for the chosen pack.
+4. Battery bay depth/placement for the locked **LP713580** (**7.1 × 35.0 × 80.0 mm**); pigtail to BT-003E; `linht-chargerd` capacity learning for 2500 mAh.
 5. Audio chain: reuse LinHT Rev C audio, or new codec + PDM mic + I2S amp.
 6. Second knob (channel) yes/no.
 8. Dual GRF5604 VHF/UHF PA split vs shared PA; VHF input/output match values.

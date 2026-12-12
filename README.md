@@ -18,11 +18,12 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 | Keypad | Grayhill 84LS-BB2-016-N (16-key, IP67) |
 | Display | Newhaven NHD-2.4-240320AF-CSXP (40-pin 0.5 mm FFC/ZIF) |
 | Charger | BQ25792, 2S (7.4 V nominal / 8.4 V charge) |
+| Battery | LP713580 2S 7.4 V 2500 mAh (7.1 × 35.0 × 80.0 mm) |
 | RFIC direction | Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) |
 | Band path | SDR-repeater Design C sheets under `hardware/rf-path/` (PE42820 U205–U208, dual GRF5604, VHF LPF, LFCN-490+) |
 | Wi-Fi / Bluetooth | Murata Type 2EL (LBES5PL2EL, NXP IW612) |
 
-The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, battery pack, dual-PA match) are listed in the spec section 9.
+The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, dual-PA match) are listed in the spec section 9.
 
 ## Repository layout
 
