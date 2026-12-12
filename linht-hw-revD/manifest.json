@@ -1,0 +1,304 @@
+{
+  "board": "linht-hw",
+  "version": "revD",
+  "git_describe": "revD",
+  "date": "2026-12-11T16:12:55+00:00",
+  "versions": {
+    "kicad_fab": "1.0.6",
+    "image": "10.0.8-1.0.6",
+    "kicad": "10.0.8",
+    "kikit": "1.8.1+9.g2aa564f",
+    "pcbdraw": "0+untagged.236.g3dd07c6",
+    "shapely": "2.2.0",
+    "python": "3.14.4",
+    "pcbnew": "10.0.8-10.0.8~ubuntu26.04.1"
+  },
+  "fab_house": "jlcpcb",
+  "wip": false,
+  "wip_reasons": [],
+  "do_not_order": false,
+  "steps": [
+    "check_reports",
+    "check_bom",
+    "schematic",
+    "bom_files",
+    "pos",
+    "gerbers",
+    "panel",
+    "step",
+    "render"
+  ],
+  "checks": {
+    "run": [
+      "bom",
+      "drc",
+      "erc",
+      "panel",
+      "parity"
+    ],
+    "passed": true,
+    "errors": 0,
+    "warnings": 22,
+    "findings": [
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm' does not match copy in library 'Package_DFN_QFN' [Footprint U11]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'MountingHole_2.2mm_M2_DIN965_Pad' does not match copy in library 'MountingHole' [Footprint H7]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm' does not match copy in library 'Package_DFN_QFN' [Footprint U10]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm' does not match copy in library 'Package_DFN_QFN' [Footprint U2]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias' does not match copy in library 'parts' [Footprint U7]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB' [Footprint J12]"
+      },
+      {
+        "source": "drc",
+        "severity": "warning",
+        "rule": "lib_footprint_mismatch",
+        "message": "Footprint 'VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm' does not match copy in library 'Package_DFN_QFN' [Footprint U14]"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "D4 (LED Red): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "D5 (LED Green): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "J2 (2S Battery): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "J11 (Keyboard): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "R23 (133k/1%): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "U1 (MCM-iMX93): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "U7 (GRF5604): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "no_lcsc",
+        "message": "U13 (LG77L): no LCSC number, the JLCPCB BOM line is empty"
+      },
+      {
+        "source": "bom",
+        "severity": "warning",
+        "rule": "other_parts",
+        "message": "no LCSC and no Mouser number: J2, U1 (see the 'other' BOM)"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "vcut_copper",
+        "message": "copper 0.401 mm from the horizontal V-cut at 13.05 mm; JLCPCB recommends >= 1.0 mm"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "vcut_copper",
+        "message": "copper 0.400 mm from the horizontal V-cut at 109.05 mm; JLCPCB recommends >= 1.0 mm"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "vcut_copper",
+        "message": "copper 0.290 mm from the horizontal V-cut at 109.05 mm, where it runs along a milled edge (no tab there: the blade only bevels the edge); JLCPCB asks >= 0.4 mm from a V-cut"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "vcut_copper",
+        "message": "copper 0.402 mm from the vertical V-cut at 13.05 mm; JLCPCB recommends >= 1.0 mm"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "vcut_copper",
+        "message": "copper 0.402 mm from the vertical V-cut at 58.53 mm; JLCPCB recommends >= 1.0 mm"
+      },
+      {
+        "source": "panel",
+        "severity": "warning",
+        "rule": "copper_edge",
+        "message": "copper 0.075 mm from a routed edge; JLCPCB needs >= 0.2 mm (ignored by panel.ignore)"
+      }
+    ]
+  },
+  "panel_check": {
+    "passed": true,
+    "errors": 0,
+    "warnings": 6
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 4919,
+      "sha256": "a512dba2a010357338a8a15ac75ddefd10e1e0303a74c9835a933913087267da"
+    },
+    {
+      "path": "bom/linht-hw_bom.xml",
+      "size": 463430,
+      "sha256": "26754b15b1a6574d35a63412764c7667964375364a644cf2d2e509f127b8cffd"
+    },
+    {
+      "path": "bom/linht-hw_bom_alternates.csv",
+      "size": 90,
+      "sha256": "34a7abb553f0366a61070cdf5f62512e8a05732907c7fa90061aabeedf8b888e"
+    },
+    {
+      "path": "bom/linht-hw_bom_jlcpcb.csv",
+      "size": 3544,
+      "sha256": "d1845fa1eaec4e3ec2438b85b1d734fbcc61cdebeefc162b8d040922a574df9c"
+    },
+    {
+      "path": "bom/linht-hw_bom_mouser.csv",
+      "size": 6436,
+      "sha256": "441beb1bab118998c136930d25caebf812fb0cba7ea14cbed89565b8c0490693"
+    },
+    {
+      "path": "bom/linht-hw_bom_other.csv",
+      "size": 296,
+      "sha256": "1e5f4ccd1392c35267d4794e4b310349212a795e071a1a91559a177a3a53a4eb"
+    },
+    {
+      "path": "fab/linht-hw_gerbers.zip",
+      "size": 1132206,
+      "sha256": "84c83eaf079df01c5e16337871a077cdf0356dfc85a598deef5ba9d4dfe49520"
+    },
+    {
+      "path": "fab/linht-hw_pos_jlcpcb.csv",
+      "size": 6034,
+      "sha256": "bfe29bfc3555fc6e33d5a11bbc58edb3d5d14ebf42de93438d72c365eef2c664"
+    },
+    {
+      "path": "linht-hw.step.xz",
+      "size": 1229636,
+      "sha256": "b6e52ef2b41ee6f5ca675b6b4e0ac4b9287a0901913dd251af7a023a6911c3f8"
+    },
+    {
+      "path": "linht-hw_schematic.pdf",
+      "size": 819115,
+      "sha256": "d507dcab5efee6b41fc512f796782a1200c5637c27df39aaafd07637865f74f1"
+    },
+    {
+      "path": "panel/linht-hw_panel.kicad_dru",
+      "size": 1642,
+      "sha256": "96b12342529e6ab4fd4a456e6926d56509b97632b221d360b8c53b9d76a60308"
+    },
+    {
+      "path": "panel/linht-hw_panel.kicad_pcb",
+      "size": 22909002,
+      "sha256": "288bd01f8fdb786dd124c121b2d388b1e422a0b58cc00f576178fac7c38ecfa2"
+    },
+    {
+      "path": "panel/linht-hw_panel.kicad_prl",
+      "size": 2301,
+      "sha256": "c740cc5309389178631409f15af559fd9e5c199ae7bed830e2fc6f56e17c854b"
+    },
+    {
+      "path": "panel/linht-hw_panel.kicad_pro",
+      "size": 45173,
+      "sha256": "ffdce6e7d81b796f936090e41e57cc453711faf6f7ba3d0fcd3c2a1a6ee3a973"
+    },
+    {
+      "path": "panel/linht-hw_panel.png",
+      "size": 319614,
+      "sha256": "d7ee9671372041ca5734ee7d21f230fc5a560dec181d0b206649a3eb9ef2e0d8"
+    },
+    {
+      "path": "panel/linht-hw_panel_bom_jlcpcb.csv",
+      "size": 3948,
+      "sha256": "c5890f719ef9e37a9f26c40541cf97001253a6d6b725323034c98376ac0755bb"
+    },
+    {
+      "path": "panel/linht-hw_panel_gerbers.zip",
+      "size": 1166040,
+      "sha256": "f5fdcc89c0edee9ebddf63aa7930d1aae14d7118dde542e9da148761be5d72ab"
+    },
+    {
+      "path": "panel/linht-hw_panel_pos_jlcpcb.csv",
+      "size": 6474,
+      "sha256": "07d5a8da8b655f35fa3a606f2b14f42d0046308f1598bd8588f7d2bbaa1cf200"
+    },
+    {
+      "path": "render/linht-hw-bottom.png",
+      "size": 444798,
+      "sha256": "5a624179be8e8a34036a233cbb29653e45a8470b36c03eaea94642d67cef3ac7"
+    },
+    {
+      "path": "render/linht-hw-preview.png",
+      "size": 673228,
+      "sha256": "dd6f3530813c7e192f64ff70adc43928fd8aa3350a99543ffa67415fae6d75ee"
+    },
+    {
+      "path": "render/linht-hw-top.png",
+      "size": 502453,
+      "sha256": "e98aa9195d6850b28e2f8ae35f62de456ae5a11e37df75cb17b1b1056aca7604"
+    },
+    {
+      "path": "reports/drc.json",
+      "size": 5631,
+      "sha256": "d5ef538102b2a3cad7437c88995dd80067440ae10a95260f04cd29bb4c72641b"
+    },
+    {
+      "path": "reports/erc.json",
+      "size": 2478,
+      "sha256": "8b8859b82b0d4882e8a129bc621c732d0984ffe4f36712a0af3d41cd03b66767"
+    },
+    {
+      "path": "reports/panel-check.json",
+      "size": 4200,
+      "sha256": "c0dc82d4ca70643b1651636da393d4e48b6095ddf255ea902bb6f6628a76e72a"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T16:11:13",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e",
+            "violations": []
+        },
+        {
+            "path": "/SoC/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/9e50fe40-00b4-48a0-8ec6-ce79209e6a2d",
+            "violations": []
+        },
+        {
+            "path": "/RF/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/396f7379-aa29-4457-8ed7-53dec5fceba4",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/be402a1e-34f3-489f-9745-963b98ced0ff",
+            "violations": []
+        },
+        {
+            "path": "/Audio/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/c40b23ce-765e-4258-88c6-173a78d6d517",
+            "violations": []
+        },
+        {
+            "path": "/Display/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/42192b89-bd04-4531-bec0-520394b48a86",
+            "violations": []
+        },
+        {
+            "path": "/Keyboard/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/058c0cc5-75b0-4494-8e78-217aac2f1bdc",
+            "violations": []
+        },
+        {
+            "path": "/Connectors/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/5f168690-b6ac-4b3d-aad0-4e97277dc85d",
+            "violations": []
+        },
+        {
+            "path": "/GNSS/",
+            "uuid_path": "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/0b7c638a-0bf4-4df2-9e8c-e9dd4f727b29",
+            "violations": []
+        }
+    ],
+    "source": "linht-hw.kicad_sch"
+}
