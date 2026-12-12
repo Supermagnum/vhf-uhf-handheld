@@ -30,7 +30,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PE42820:PE42820"
+		(property "Footprint" "parts:PE42820"
 			(at 0 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)

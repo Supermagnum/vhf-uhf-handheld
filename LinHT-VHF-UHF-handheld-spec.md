@@ -249,8 +249,8 @@ Fit limit for an internal pack: stay under the **75 mm** inside width (prefer �
 
 ## 7. VHF
 
-- The RF schematic now carries the dual-band antenna path from the SDR-repeater module (Design C): PE42820 band switch (U14, `RF_BAND_SEL`), UHF arm FL1 LFCN-490+, and the VHF elliptic harmonic LPF (swrfilters values). Shared GRF5604 PA and SKY13330 T/R are retained for now; a second VHF PA / match may follow.
-- RFIC direction remains Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) for VHF+UHF coverage (130–175 MHz and 400–480 MHz class).
+- The LinHT SKY13330 / single-GRF5604 antenna path has been **replaced** by the SDR-repeater Design C RF sheets in `hardware/rf-path/`: four PE42820 switches (refs +200 → U205–U208), dual GRF5604 PAs (U201 UHF, U202 VHF), VHF elliptic LPF, UHF LFCN-490+, and antenna/coupler sheet. Control bridges: `RF_BAND_SEL`↔`BAND_SEL`, `RF_SW_CTRL`↔`TR_SW`, `RF_PA_ENABLE`↔`RF_PA_ENABLE_UHF`/`_VHF`.
+- Heimdall X1 / HT13G-M and the PE4312 DSA chain stay on `rf.kicad_sch`, joined through global nets `RF_OUT` / `RF_IN`.
 - Reserve chassis heat path for the PA area. Power levels and DPD for VHF need their own calibration entries (today's LinHT levels are calibrated at 435 MHz).
 
 ---

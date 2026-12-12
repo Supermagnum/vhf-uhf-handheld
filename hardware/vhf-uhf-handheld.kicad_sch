@@ -4594,4 +4594,144 @@
 		)
 	)
 	(embedded_fonts no)
+	(sheet
+		(at 210.0 39.37)
+		(size 50.8 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 200 230 255 1)
+		)
+		(uuid "834e838f-6914-4bda-ad52-a313648f1b12")
+		(property "Sheetname" "RF switching"
+			(at 210.0 38.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rf-path/rfswitch.kicad_sch"
+			(at 210.0 75.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+	)
+
+	(sheet
+		(at 265.0 39.37)
+		(size 50.8 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 200 230 255 1)
+		)
+		(uuid "ffc48020-488a-49c4-8f50-4ad08b02c46e")
+		(property "Sheetname" "RF power amp UHF"
+			(at 265.0 38.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rf-path/RF-power.kicad_sch"
+			(at 265.0 75.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+	)
+
+	(sheet
+		(at 210.0 84.37)
+		(size 50.8 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 200 230 255 1)
+		)
+		(uuid "49cdaab2-1797-432e-b472-b5fba8af0490")
+		(property "Sheetname" "RF power amp VHF"
+			(at 210.0 83.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rf-path/RF-power-vhf.kicad_sch"
+			(at 210.0 120.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+	)
+
+	(sheet
+		(at 265.0 84.37)
+		(size 50.8 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 200 230 255 1)
+		)
+		(uuid "c81d00c1-fa4a-4429-8ed1-e0b134474e85")
+		(property "Sheetname" "Filters and antenna"
+			(at 265.0 83.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rf-path/swrfilters.kicad_sch"
+			(at 265.0 120.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+	)
+
 )
