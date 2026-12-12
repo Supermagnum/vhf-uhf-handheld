@@ -3141,26 +3141,6 @@
 				(justify right)
 			)
 		)
-		(pin "LCD_SDA" input
-			(at 113.03 25.4 0)
-			(uuid "863ba5c7-c22f-42bf-a4e4-3badcb16964e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FLASHLIGHT" input
-			(at 113.03 50.8 0)
-			(uuid "b6aa6a10-f3e1-4d3d-9c05-4810ca1b9620")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "LED_A" input
 			(at 113.03 43.18 0)
 			(uuid "850d24d0-aa4f-4a2e-aa73-e26bc3adcd1e")

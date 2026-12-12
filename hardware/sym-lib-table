@@ -7,4 +7,5 @@
   (lib (name "WM8960")(type "KiCad")(uri "${KIPRJMOD}/parts/WM8960.kicad_sym")(options "")(descr ""))
   (lib (name "parts")(type "KiCad")(uri "${KIPRJMOD}/parts/parts.kicad_sym")(options "")(descr ""))
   (lib (name "LBES5PL2EL")(type "KiCad")(uri "${KIPRJMOD}/parts/LBES5PL2EL.kicad_sym")(options "")(descr "Murata Type 2EL Wi-Fi/BT IW612"))
+  (lib (name "PE42820")(type "KiCad")(uri "${KIPRJMOD}/parts/PE42820.kicad_sym")(options "")(descr "pSemi PE42820 RF SPDT"))
 )

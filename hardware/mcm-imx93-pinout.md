@@ -198,7 +198,7 @@ Existing voltage rails are unchanged.
 | Bluetooth UART | UART2_TX / UART2_RX (+ CTS/RTS GPIOs) | Type 2EL HCI UART (was NC) |
 | Bluetooth PCM | free 3.3 V GPIOs / SAI | Type 2EL PCM voice |
 | WLAN power-down | GPIO | `WL_PD_N` → Type 2EL `PDn` |
-| RF band path | GPIO | `RF_BAND_SEL` → U14 BGS12P2L6 |
+| RF band path | GPIO | `RF_BAND_SEL` → U14 PE42820 (SDR-repeater band path) |
 | BT/Wi-Fi antenna | — | J15 Hirose U.FL-R-SMT-1(10) on ANT0 (shared) |
 
 RFIC IC1 Value is **Heimdall X1** (HT13G-M), SX1255 pin-compatible footprint retained.

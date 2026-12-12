@@ -14,14 +14,15 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 |---|---|
 | SoM | CompuLab MCM-iMX93 (i.MX9352) |
 | Main PCB | 100 × 74 mm, 2.5 mm corner radius |
-| Enclosure width | 85 mm outside, 5 mm walls, 75 mm inside |
+| Enclosure | 85 mm outside width; outside length ≥ 111 mm (PCB length + 2×0.5 mm + 2×5 mm walls) |
 | Keypad | Grayhill 84LS-BB2-016-N (16-key, IP67) |
+| Display | Newhaven NHD-2.4-240320AF-CSXP (40-pin 0.5 mm FFC/ZIF) |
 | Charger | BQ25792, 2S (7.4 V nominal / 8.4 V charge) |
 | RFIC direction | Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) |
-| Band switch | Infineon BGS12P2L6 (schematic symbol placed; RF splice open) |
+| Band path | SDR-repeater dual-band path (PE42820 band switch, VHF elliptic LPF \|\| UHF LFCN-490+) |
 | Wi-Fi / Bluetooth | Murata Type 2EL (LBES5PL2EL, NXP IW612) |
 
-Open items (VHF L/C values, RF path splice of U14 into the antenna chain, SoC mapping for BT UART/PCM and `WL_PD_N`, display, battery pack) are listed in the spec section 9.
+The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, battery pack, dual-PA match) are listed in the spec section 9.
 
 ## Repository layout
 
@@ -29,6 +30,7 @@ Open items (VHF L/C values, RF path splice of U14 into the antenna chain, SoC ma
 .
 ├── LinHT-VHF-UHF-handheld-spec.md   Platform and enclosure specification
 ├── README.md
+├── docs/rf-from-sdr-repeater/       Dual-band RF docs and datasheets (from SDR-repeater)
 └── hardware/                        KiCad 9/10 project
     ├── vhf-uhf-handheld.kicad_pro
     ├── vhf-uhf-handheld.kicad_sch   Root schematic (hierarchical sheets)
@@ -45,6 +47,8 @@ Open items (VHF L/C values, RF path splice of U14 into the antenna chain, SoC ma
 ```
 
 Open `hardware/vhf-uhf-handheld.kicad_pro` in KiCad. Exported schematics live under `hardware/schematics/` (regenerate with the project Makefile or KiCad Plot when sheets change).
+
+RF path notes, switch/filter write-ups and part datasheets copied from the SDR-repeater project are in [docs/rf-from-sdr-repeater/](docs/rf-from-sdr-repeater/).
 
 ## Relation to LinHT
 

@@ -17,7 +17,7 @@ Status: draft, 12 December 2026. Dimensions are not fixed yet; this file records
 | Wall thickness | **5 mm** | CNC strength, seal land, PA heat path |
 | Inside width | **75 mm** (85 − 2×5) | Keypad body behind the panel must be ≤ 75 mm — check the 84LS cut-out drawing; the 78.74 mm overall keypad only fits if the part behind the front panel is ≤ 75 mm |
 | Main PCB | **100 × 74 mm** (0.5 mm clearance per side in the 75 mm inside width) | Board outline for the new enclosure; length/width may grow for the battery bay |
-| Case length | Inside ≥ **101 mm**, outside ≥ **111 mm** (5 mm walls) | Follows the 100 mm PCB length + clearance |
+| Case length | Outside length = PCB length + 2 × 0.5 mm clearance + 2 × 5 mm walls (≥ **111 mm** for the current **100 mm** PCB) | Inside length ≥ PCB length + 1 mm; walls 5 mm each end |
 | PCB corners | Radius ≥ case inside corner radius (board uses **2.5 mm** for now) | Avoid copper/edge clash with CNC fillet |
 | Enclosure | CNC-machined aluminium, anodized, sealed | Heat sink for the PA, waterproof, EMI shield |
 | Antennas | All external: main VHF/UHF, Bluetooth/Wi-Fi, GNSS | The metal chassis blocks internal antennas |
@@ -112,9 +112,16 @@ Profiles to support: HFP/HSP (headset voice), A2DP + AVRCP, SPP (CAT/KISS-TNC st
 - **Material:** 6061 aluminium, CNC-machined. PCBWay offers CNC milling (3-, 4- and 5-axis) with anodizing, hard anodizing and bead blast.
 - **Outside width:** **85 mm** (provisional; set by the Grayhill 84LS-BB2-016-N).
 - **Wall thickness:** **5 mm** → **75 mm** inside width.
-- **Main PCB:** **100 × 74 mm** (0.5 mm clearance each side in the 75 mm inside width). Inside case length ≥ **101 mm**, outside length ≥ **111 mm**.
+- **Main PCB:** **100 × 74 mm** (0.5 mm clearance each side in the 75 mm inside width). Current Edge.Cuts length is **100 mm**.
+- **Chassis length:** outside length = PCB length + 2 × 0.5 mm clearance + 2 × 5 mm walls. For the current 100 mm PCB that is **≥ 111 mm** outside (inside ≥ **101 mm**). If the PCB length changes, recompute with the same formula.
 - **PCB corners:** radius at least equal to the case inside corner radius (**2.5 mm** on the board until the CNC tool and fillet are fixed).
 - **Keypad fit:** the Grayhill 84LS is about **78.74 mm** wide overall. It only fits this case if the portion behind the front panel is **≤ 75 mm** — confirm against Grayhill’s 84LS cut-out / mounting drawing before locking the panel machining.
+
+### Why the chassis is this size
+
+- The case is large because it uses a commercially available screen (Newhaven NHD-2.4-240320AF-CSXP) and keypad (Grayhill 84LS), not the Retevis C62 donor display and keypad that LinHT uses.
+- The dual-band RF band-switching method taken from the SDR-repeater module does not fit on the existing LinHT board, so the main PCB has been enlarged (100 × 74 mm outline).
+- A better RF switching method may exist, and also a better keypad, chassis and screen, if a suitable factory can be persuaded to manufacture a dual-band version with Bluetooth and Wi-Fi.
 - **Battery bay:** pack sits in the enclosure depth or in length beyond the PCB; the PCB outline may be adjusted (outline only) to leave room. See section 6.9 for pack candidates that match the LinHT **2S / BQ25792** charger and **BT-003E** spring contacts (or a short pigtail to that connector).
 - **Sealing:** O-ring groove between the two shells; every opening is sealed (table below).
 - **Pressure vent:** a GORE adhesive vent (VE series) so temperature and altitude changes do not stress the seals.
@@ -157,8 +164,9 @@ Profiles to support: HFP/HSP (headset voice), A2DP + AVRCP, SPP (CAT/KISS-TNC st
 
 - **Newhaven NHD-2.4-240320AF-CSXP** – 2.4", 240 × 320, IPS, 1,200 nit (sunlight readable), ST7789VI, 3-wire SPI or 8/16-bit 8080 parallel.
   - Outline 42.8 × 59.91 × 2.55 mm, viewing area 38.32 × 50.56 mm.
-  - 40-pin FFC, 0.5 mm pitch. Mating: 40-pin 0.5 mm ZIF FFC connector, e.g. Hirose FH12-40S-0.5SH(55); check the contact side against the panel datasheet.
-  - Operating −20 to +70 °C. LCD response slows in the cold, which matters for Norwegian winters.
+  - 40-pin FFC, 0.5 mm pitch. Mating: 40-pin 0.5 mm bottom-contact ZIF, e.g. Hirose FH12-40S-0.5SH(55) or Molex 54132-4062 (Newhaven datasheet). FFC gold fingers face the PCB.
+  - Pinout (Newhaven Rev2B): 1 GND; 2–5 NC; 6 SDO; 7 VDD; 8 VDDI; 9 SDA; 10 CSX; 11 SCL (3/4-wire SPI) / DCX (parallel); 12 DCX (4-wire SPI) / WRX (parallel); 13 RDX; 14–29 DB0–DB15; 30 RESX; 31–33 IM0–IM2; 34–37 LED-K1–K4; 38 LED-A; 39 GND; 40 TE.
+  - Operating −20 to +70 °C. LCD response slows in the cold, which matters for north European winters.
   - Check that the 9-bit 3-wire SPI mode works with the i.MX 93 LPSPI under the Linux MIPI-DBI driver. If not, use the 8080 parallel mode or choose a DSI panel. The MCM-iMX93 offers MIPI-DSI, LVDS and parallel RGB.
 - A larger panel (2.8–3.5") is possible if the case grows. Same rule: FFC/ZIF connector, IPS, ≥ 800 nit.
 
@@ -241,9 +249,9 @@ Fit limit for an internal pack: stay under the **75 mm** inside width (prefer �
 
 ## 7. VHF
 
-- SX1255 covers UHF only. VHF needs a VHF-capable IQ transceiver (the planned SX1255-pin-compatible HT13G RFIC, 130–175 MHz and 400–480 MHz, or an interim solution), a VHF PA path, a TX harmonic low-pass and RX band filters, plus band switching.
-- Reserve space for a VHF filter/PA board in the enclosure, sharing the PA heat path to the chassis.
-- Power levels and DPD for VHF need their own calibration entries (today's levels are calibrated at 435 MHz).
+- The RF schematic now carries the dual-band antenna path from the SDR-repeater module (Design C): PE42820 band switch (U14, `RF_BAND_SEL`), UHF arm FL1 LFCN-490+, and the VHF elliptic harmonic LPF (swrfilters values). Shared GRF5604 PA and SKY13330 T/R are retained for now; a second VHF PA / match may follow.
+- RFIC direction remains Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) for VHF+UHF coverage (130–175 MHz and 400–480 MHz class).
+- Reserve chassis heat path for the PA area. Power levels and DPD for VHF need their own calibration entries (today's LinHT levels are calibrated at 435 MHz).
 
 ---
 
@@ -251,7 +259,7 @@ Fit limit for an internal pack: stay under the **75 mm** inside width (prefer �
 
 | Link | Connector |
 |---|---|
-| Display ↔ main | 40-pin 0.5 mm FFC/ZIF |
+| Display ↔ main | 40-pin 0.5 mm bottom-contact FFC/ZIF (Newhaven NHD-2.4-240320AF-CSXP; Hirose FH12-40S-0.5SH(55) / Molex 54132-4062) |
 | Keypad (Grayhill 84LS-BB2-016-N) ↔ main | 2.54 mm pin header on keypad → socket + short cable → latching header on main board (8 matrix lines + shield) |
 | Speaker ↔ main | JST GH 2-pin, latching |
 | Encoder (if off-board) ↔ main | JST GH 6-pin |
@@ -270,7 +278,7 @@ Fit limit for an internal pack: stay under the **75 mm** inside width (prefer �
 4. Battery pack choice among section 6.9 candidates (C62 spring pack vs flat 2S pouch + pigtail to BT-003E); final bay depth; `linht-chargerd` capacity learning for the chosen pack.
 5. Audio chain: reuse LinHT Rev C audio, or new codec + PDM mic + I2S amp.
 6. Second knob (channel) yes/no.
-8. VHF RF hardware choice.
+8. Dual GRF5604 VHF/UHF PA split vs shared PA; VHF input/output match values.
 9. Wi-Fi use (5 GHz) or Bluetooth only; antenna type for RP-SMA port.
 
 ---
