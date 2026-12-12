@@ -1,0 +1,16 @@
+# Editor / agent
+.claude/
+.cursor/
+*.lck
+*~
+
+# Local KiCad backups and caches
+hardware-backup-*/
+**/backups/
+**/fp-info-cache
+**/#auto_saved_files#
+*.kicad_prl
+*-backups/
+
+# Build outputs (keep exported schematics PDFs under hardware/schematics/)
+hardware/build/

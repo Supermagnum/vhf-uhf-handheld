@@ -1,3 +1,0 @@
-References,Quantity,Order Quantity,Value,Footprint,Manufacturer,MPN,Description,Source
-J2,1,50,2S Battery,Connector_01x03_BT-003E,,,"Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)",
-U1,1,50,MCM-iMX93,MCM-iMX93,,MCM-iMX93-C1700D-D2-N32,,

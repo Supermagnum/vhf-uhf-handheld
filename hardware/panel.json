@@ -1,0 +1,35 @@
+{
+    "tabs": {
+        "type": "annotation"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "layer": "Cmts.User"
+    },
+    "framing": {
+        "type": "frame",
+        "width": "11mm"
+    },
+    "tooling": {
+        "type": "3hole",
+        "size": "1.152mm",
+        "hoffset": "5mm",
+        "voffset": "5.5mm",
+        "paste": false,
+        "soldermaskmargin": "1.3mm"
+    },
+    "fiducials": {
+        "type": "3fid",
+        "coppersize": "1mm",
+        "opening": "2mm",
+        "hoffset": "20mm",
+        "voffset": "5.5mm"
+    },
+    "text": {
+        "type": "simple",
+        "voffset": "5.5mm",
+        "width": "2.0mm",
+        "height": "2.0mm",
+        "text": "VHF/UHF handheld PCB"
+    }
+}
