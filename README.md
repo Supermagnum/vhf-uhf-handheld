@@ -8,6 +8,8 @@ This repository is early schematic and enclosure work. It is not a finished prod
 
 Draft platform and enclosure specification; KiCad project renamed from LinHT-hw and adjusted for the new board outline and schematic-only dual-band / Wi-Fi changes.
 
+Please read the github issues for this repo.
+
 The main PCB has **not been routed** yet. Treat `hardware/vhf-uhf-handheld.kicad_pcb` as an unrouted placeholder while the schematics are still changing.
 
 Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
