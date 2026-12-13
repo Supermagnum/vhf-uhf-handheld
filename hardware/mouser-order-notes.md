@@ -6,6 +6,8 @@ Order these new BOM parts from Mouser:
 - `0402HP-20NXGRW`
 - `520-2520MV-120-BN-T`
 - `571-1909763-1`
+- `SN74AXC4T774PWR` (U17, TSSOP-16; Bluetooth PCM 3.3 V to 1.8 V)
+- `SN74LV1T32DBVR` (U18, SOT-23-5; OR-merge codec/BT DOUT onto SAI3_RX)
 
 IPEX cable: https://www.aliexpress.com/item/1005012352855310.html
 Button dome: https://www.aliexpress.com/item/33001419494.html

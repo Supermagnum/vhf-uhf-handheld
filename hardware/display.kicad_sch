@@ -5406,7 +5406,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C163415"
 			(at 219.71 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5439,7 +5439,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0603JR-072RL"
 			(at 219.71 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5463,6 +5463,17 @@
 		)
 		(property "Mouser Part Number" ""
 			(at 219.71 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 219.71 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
