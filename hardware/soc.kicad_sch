@@ -4154,10 +4154,6 @@
 		(uuid "76eac430-6e91-4673-a36d-957b00abd1ae")
 	)
 	(no_connect
-		(at 91.44 45.72)
-		(uuid "7fef0566-9992-4469-bc88-e49dd046eade")
-	)
-	(no_connect
 		(at 143.51 125.73)
 		(uuid "8197710c-e845-47f8-a37d-4beb400cf6bd")
 	)
@@ -4847,16 +4843,6 @@
 			(type default)
 		)
 		(uuid "4334e8a2-77c7-48d4-bdf7-1363bb4cd785")
-	)
-	(wire
-		(pts
-			(xy 127 40.64) (xy 127 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ab961e-5c11-4457-a5c4-99c9cc119bca")
 	)
 	(wire
 		(pts
@@ -6653,17 +6639,6 @@
 			(justify left)
 		)
 		(uuid "9e83f590-b020-41ef-bf86-97cb65f3e5a5")
-	)
-	(hierarchical_label "CODEC_RST"
-		(shape output)
-		(at 127 40.64 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a3b769a1-398e-4089-8229-75e8a1cf8640")
 	)
 	(hierarchical_label "I2S0_WS"
 		(shape input)
@@ -9229,4 +9204,30 @@
 			)
 		)
 	)
+	(no_connect
+		(at 127 45.72)
+		(uuid "5cc6c113-2136-4836-8b47-22823196c522")
+	)
+	(hierarchical_label "CODEC_RST"
+		(shape output)
+		(at 91.44 40.64 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f94c946-5804-478d-af49-25b87b0ca924")
+	)
+	(wire
+		(pts
+			(xy 91.44 40.64) (xy 91.44 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d64ae70-40b1-4993-bc6f-c8a9e8fce564")
+	)
+
 )

@@ -7,6 +7,8 @@
   (lib (name "WM8960")(type "KiCad")(uri "${KIPRJMOD}/parts/WM8960.kicad_sym")(options "")(descr ""))
   (lib (name "parts")(type "KiCad")(uri "${KIPRJMOD}/parts/parts.kicad_sym")(options "")(descr ""))
   (lib (name "LBES5PL2EL")(type "KiCad")(uri "${KIPRJMOD}/parts/LBES5PL2EL.kicad_sym")(options "")(descr "Murata Type 2EL Wi-Fi/BT IW612"))
+  (lib (name "SN74AXC4T774")(type "KiCad")(uri "${KIPRJMOD}/parts/SN74AXC4T774.kicad_sym")(options "")(descr "TI 4-bit dual-supply bus transceiver"))
+  (lib (name "SN74LV1T32")(type "KiCad")(uri "${KIPRJMOD}/parts/SN74LV1T32.kicad_sym")(options "")(descr "TI single OR gate level shifter"))
   (lib (name "PE42820")(type "KiCad")(uri "${KIPRJMOD}/parts/PE42820.kicad_sym")(options "")(descr "pSemi PE42820 RF SPDT"))
   (lib (name "RDC-20-52-10W+")(type "KiCad")(uri "${KIPRJMOD}/parts/RDC-20-52-10W+.kicad_sym")(options "")(descr ""))
   (lib (name "92_N-50-0-6_111_NY")(type "KiCad")(uri "${KIPRJMOD}/parts/92_N-50-0-6_111_NY.kicad_sym")(options "")(descr ""))

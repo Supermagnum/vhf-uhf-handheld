@@ -119,7 +119,7 @@ available mux function as a reference, not a requirement to configure it.
 | GPIO2_IO[6]     | GPIO2_IO[6]     | Pin 107 | RF_ATT_DATA            | 3.3V        | MX93_PAD_GPIO_IO06__GPIO2_IO06        |
 | SPI6_SCK        | GPIO2_IO[3]     | Pin 108 | SPI1_SCK               | 3.3V        | MX93_PAD_GPIO_IO03__LPSPI6_SCK        |
 | GPIO3_IO[20]    | SDIO3_CLK       | Pin 109 | NC                     | 1.8V        | MX93_PAD_SD3_CLK__GPIO3_IO20          |
-| GPIO3_IO[24]    | SDIO3_DATA2     | Pin 110 | CODEC_RESET_N          | 1.8V        | MX93_PAD_SD3_DATA2__GPIO3_IO24        |
+| GPIO3_IO[24]    | SDIO3_DATA2     | Pin 110 | NC                     | 1.8V        | MX93_PAD_SD3_DATA2__GPIO3_IO24        |
 | GPIO3_IO[25]    | SDIO3_DATA3     | Pin 111 | RF_PA_ENABLE           | 1.8V        | MX93_PAD_SD3_DATA3__GPIO3_IO25        |
 | GPIO3_IO[23]    | SDIO3_DATA1     | Pin 112 | EXT_PTT                | 1.8V        | MX93_PAD_SD3_DATA1__GPIO3_IO23        |
 | GPIO3_IO[21]    | SDIO3_CMD       | Pin 113 | INT_PTT                | 1.8V        | MX93_PAD_SD3_CMD__GPIO3_IO21          |
@@ -133,7 +133,7 @@ available mux function as a reference, not a requirement to configure it.
 | SPI3_SIN        | GPIO2_IO[9]     | Pin 121 | SPI0_MISO              | 3.3V        | MX93_PAD_GPIO_IO09__LPSPI3_SIN        |
 | SPI3_SCK        | GPIO2_IO[11]    | Pin 122 | SPI0_SCK               | 3.3V        | MX93_PAD_GPIO_IO11__LPSPI3_SCK        |
 | SPI3_SOUT       | GPIO2_IO[10]    | Pin 123 | SPI0_MOSI              | 3.3V        | MX93_PAD_GPIO_IO10__LPSPI3_SOUT       |
-| GPIO2_IO[5]     | GPIO2_IO[5]     | Pin 124 | STATUS LED A           | 3.3V        | MX93_PAD_GPIO_IO05__GPIO2_IO05        |
+| GPIO2_IO[5]     | GPIO2_IO[5]     | Pin 124 | CODEC_RESET_N          | 3.3V        | MX93_PAD_GPIO_IO05__GPIO2_IO05        |
 | GPIO2_IO[4]     | GPIO2_IO[4]     | Pin 125 | STATUS LED B           | 3.3V        | MX93_PAD_GPIO_IO04__GPIO2_IO04        |
 | SAI1_TX_SYNC    | SAI1_TX_SYNC    | Pin 126 | I2S0_WS                | 3.3V        | MX93_PAD_SAI1_TXFS__SAI1_TX_SYNC      |
 |                 | VCC_RTC         | Pin 127 | +3.3VP (RTC backup)    | 3.3V supply |                                       |
@@ -170,8 +170,14 @@ available mux function as a reference, not a requirement to configure it.
 
 ## Audio, debug and supplies
 
-- Pin 110 `GPIO3_IO24` drives the active-low codec reset, net `/Audio/RESET`;
-  R54 is a 100 kΩ pull-up to the codec's 1.8 V `VDD` rail.
+- Pin 124 `GPIO2_IO5` drives the active-low codec reset, net `/Audio/RESET`;
+  R54 is a 100 kΩ pull-up to +3V3 (matches the pad and U10 IOVDD). Pin 110
+  (`GPIO3_IO24`, 1.8 V SD3 bank) is NC. On the software side, the device tree
+  codec reset GPIO must change from `GPIO3_IO24` to `GPIO2_IO5`.
+- U10 (TLV320AIC3100) IOVDD is planned on +3V3 to match SAI3 at 3.3 V (CompuLab
+  MCM-iMX93 Reference Guide, Table 12). DVDD stays on +1V8. LinHT Rev D ran
+  IOVDD at 1.8 V against SAI3 at 3.3 V; that mismatch is inherited from upstream
+  and is corrected here for TDM sharing with U15.
 - The codec MCLK comes from the separate **12 MHz Y2 oscillator**. SoM pin 100
   is NC; do not describe its SAI3 clock as the codec's physical MCLK source.
 - Pin 105 is the RF attenuator latch GPIO, not a PWM signal.
@@ -190,13 +196,13 @@ Pin macros: [Linux imx93-pinfunc.h](https://github.com/torvalds/linux/blob/v6.12
 ## Carrier additions (dual-band handheld draft)
 
 Schematic-only connections for the Murata Type 2EL (`LBES5PL2EL`) and Heimdall dual-band path.
-Existing voltage rails are unchanged.
+Wi-Fi / RF rails are unchanged; U10 IOVDD moves to +3V3 for SAI3 TDM (see Audio notes).
 
 | Function | MCM / net | LinHT use |
 | --- | --- | --- |
 | Wi-Fi SDIO | `SD2_CLK/CMD/D0..D3` (USDHC2) | Type 2EL SDIO |
 | Bluetooth UART | UART2_TX / UART2_RX (+ CTS/RTS GPIOs) | Type 2EL HCI UART (was NC) |
-| Bluetooth PCM | free 3.3 V GPIOs / SAI | Type 2EL PCM voice |
+| Bluetooth PCM | SAI3 via U17/U18 (planned) | Type 2EL PCM TDM share with U10; U15 VIO=1.8 V; SN74AXC4T774 (U17) 3.3 V→1.8 V for BCLK/FS/TX_DATA0; SN74LV1T32 (U18) OR-merges U10 DOUT and U15 PCM_DOUT onto SAI3_RX_DATA0; both DOUTs 4.7 kOhm pull-down, tri-state outside slot |
 | WLAN power-down | GPIO | `WL_PD_N` → Type 2EL `PDn` |
 | RF band path | Pin 102 `GPIO2_IO[14]` | `RF_BAND_SEL` → Design C `BAND_SEL` (PE42820 band switches) |
 | BT/Wi-Fi antenna | — | J15 Hirose U.FL-R-SMT-1(10) on ANT0 (shared) |

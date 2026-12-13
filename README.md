@@ -30,10 +30,14 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 
 USDHC2 (SDIO to U15) must stay at 3.3 V I/O: in the device tree, keep the SDIO bus at 3.3 V and do not allow 1.8 V signalling (U15 SD_VIO = +3V3).
 
-Bluetooth PCM path (open): U15 PCM_CLK, PCM_SYNC, PCM_DOUT and PCM_DIN go only to test points TP23–TP26. No SAI is free on the MCM-iMX93 (SAI1 = Heimdall I/Q, SAI3 = audio codec, SAI2 conflicts with ENET2/keyboard), so PCM is not connected to the SoC.
+Codec reset moved off the 1.8 V SD3 bank: hardware uses SoM pin 124 (`GPIO2_IO5`, 3.3 V). When updating the device tree, change the codec reset GPIO from `GPIO3_IO24` to `GPIO2_IO5`.
+
+Bluetooth PCM path (issue #1): HFP/HSP SCO voice is planned to share SAI3 with the audio codec (U10) in TDM. No spare SAI is free (SAI1 = Heimdall I/Q, SAI3 = codec, SAI2 conflicts with ENET2/keyboard). Wiring is planned in the schematic via level translators U17/U18; acceptance criteria are unchanged.
 - A2DP and LE Audio are not affected: their audio travels over the HCI UART (LPUART5).
-- HFP/HSP voice (SCO) normally uses PCM. Options still to decide: SCO over HCI (if supported by the NXP IW612 firmware/driver), or sharing SAI3 with the codec in TDM mode.
-- U15 PCM pins are on VIO = 1.8 V (+1V8_WIFI).
+- Check 4 (I/O voltage) is resolved with level translation: SN74AXC4T774 (U17, 3.3 V to 1.8 V) for SAI3 BCLK, FS and TX_DATA0 to U15 PCM_CLK / PCM_SYNC / PCM_DIN; SN74LV1T32 OR gate (U18, accepts 1.8 V inputs at 3.3 V VCC) merges U10 DOUT and U15 PCM_DOUT onto the single SAI3_RX_DATA0 line. Both DOUTs have 4.7 kOhm pull-downs and must be tri-stated outside their TDM slot. Option (b) (second SAI3 RX lane) is not needed; the OR gate replaces it.
+- Codec fix: U10 IOVDD is moved from +1V8 to +3V3 to match SAI3 (3.3 V per CompuLab MCM-iMX93 Reference Guide, Table 12). DVDD stays on +1V8. LinHT Rev D has U10 IOVDD on 1.8 V with SAI3 at 3.3 V; the same mismatch is inherited from upstream.
+- Check 1 (shared frame rate) remains open: during a Bluetooth call SAI3 runs at 8 or 16 kHz for both codec and U15; verify no clicks or dropouts when switching.
+- HFP/HSP voice (SCO) fallback if TDM acceptance fails: SCO over HCI if the NXP IW612 firmware/driver supports it; otherwise leave HFP unsupported.
 
 The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, dual-PA match) are listed in the spec section 9.
 
