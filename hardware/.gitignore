@@ -8,6 +8,9 @@
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups
+*vhf-uhf-handheld-backups*
+*.before-restore*
+*corrupted-before-restore*
 *.kicad_prl
 *.sch-bak
 *~
@@ -18,6 +21,9 @@ _autosave-*
 *.lck
 fp-info-cache
 \#auto_saved_files\#
+
+# Local helpers and backups (also covered by repo-root .gitignore)
+scripts/
 
 # Netlist files (exported from Eeschema)
 *.net

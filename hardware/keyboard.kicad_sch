@@ -8,7 +8,6 @@
 		(title "VHF/UHF handheld")
 		(date "2026-12-01")
 		(rev "D")
-		(company "")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x01"
@@ -2100,7 +2099,8 @@
 		)
 		(uuid "f9f0b31d-d6f3-4446-96b8-f77bf78e2fef")
 	)
-	(label "D4"
+	(global_label "D4"
+		(shape bidirectional)
 		(at 132.08 95.25 0)
 		(effects
 			(font
@@ -2109,8 +2109,20 @@
 			(justify left bottom)
 		)
 		(uuid "343845ae-48cf-40a9-8b07-e43f4706861d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D5"
+	(global_label "D5"
+		(shape bidirectional)
 		(at 132.08 92.71 0)
 		(effects
 			(font
@@ -2119,8 +2131,20 @@
 			(justify left bottom)
 		)
 		(uuid "383b1cc1-0695-4ea7-86cf-faae8308cc17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D2"
+	(global_label "D2"
+		(shape bidirectional)
 		(at 132.08 100.33 0)
 		(effects
 			(font
@@ -2129,8 +2153,20 @@
 			(justify left bottom)
 		)
 		(uuid "38fb9ac0-7ee6-471f-9128-5926bf8601e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D9"
+	(global_label "D9"
+		(shape bidirectional)
 		(at 132.08 82.55 0)
 		(effects
 			(font
@@ -2139,8 +2175,20 @@
 			(justify left bottom)
 		)
 		(uuid "5d6fd1a5-7fc0-4ccb-9b8b-2ae728bc66a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D8"
+	(global_label "D8"
+		(shape bidirectional)
 		(at 132.08 85.09 0)
 		(effects
 			(font
@@ -2149,8 +2197,20 @@
 			(justify left bottom)
 		)
 		(uuid "8f1e6009-d4aa-4baf-b518-bee60e1444a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D1"
+	(global_label "D1"
+		(shape bidirectional)
 		(at 132.08 102.87 0)
 		(effects
 			(font
@@ -2159,8 +2219,20 @@
 			(justify left bottom)
 		)
 		(uuid "c90aec24-8145-4dbe-bacb-35d043531ffb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D6"
+	(global_label "D6"
+		(shape bidirectional)
 		(at 132.08 90.17 0)
 		(effects
 			(font
@@ -2169,8 +2241,20 @@
 			(justify left bottom)
 		)
 		(uuid "c96bc0d3-abe1-4c8e-a405-dfea01741ef8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D3"
+	(global_label "D3"
+		(shape bidirectional)
 		(at 132.08 97.79 0)
 		(effects
 			(font
@@ -2179,8 +2263,20 @@
 			(justify left bottom)
 		)
 		(uuid "d9df7837-e30c-4325-9ce3-87053b157782")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "D7"
+	(global_label "D7"
+		(shape bidirectional)
 		(at 132.08 87.63 0)
 		(effects
 			(font
@@ -2189,6 +2285,17 @@
 			(justify left bottom)
 		)
 		(uuid "faa1f5b2-6dbc-4f6a-b962-706fdc2fc7cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(hierarchical_label "KBD_PWM"
 		(shape input)
@@ -2269,7 +2376,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 124.7831 0)
+			(at 130.81 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2337,7 +2444,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f1a77a6-2431-47ea-a8d3-c0f79f2331a0")
 		(property "Reference" "R44"
-			(at 163.322 100.3878 0)
+			(at 163.83 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2348,7 +2455,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 163.322 102.8121 0)
+			(at 163.83 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2359,7 +2466,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 166.878 101.6 90)
+			(at 166.37 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2497,7 +2604,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 110.8131 0)
+			(at 165.1 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2573,7 +2680,7 @@
 			)
 		)
 		(property "Value" "BTN_2"
-			(at 48.768 114.3 0)
+			(at 48.26 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2683,7 +2790,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.768 118.11 0)
+			(at 48.26 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2784,7 +2891,7 @@
 		(fields_autoplaced yes)
 		(uuid "8516c6a4-ff23-4457-9072-cb10a48333ed")
 		(property "Reference" "R43"
-			(at 156.718 82.6078 0)
+			(at 156.21 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2795,7 +2902,7 @@
 			)
 		)
 		(property "Value" "150R/0.5W"
-			(at 156.718 85.0321 0)
+			(at 156.21 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2806,7 +2913,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 153.162 83.82 90)
+			(at 153.67 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2943,7 +3050,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 104.1399 90)
+			(at 68.58 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3022,7 +3129,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 118.1099 90)
+			(at 68.58 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3102,7 +3209,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 110.8131 0)
+			(at 154.94 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3170,7 +3277,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab2d7cbc-c85e-4b59-85f7-27e8126e9e4c")
 		(property "Reference" "R45"
-			(at 171.45 90.0895 90)
+			(at 171.45 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3180,7 +3287,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 171.45 92.5138 90)
+			(at 171.45 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3190,7 +3297,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 171.45 97.028 90)
+			(at 171.45 96.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3327,7 +3434,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 130.81 68.2569 0)
+			(at 130.81 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3403,7 +3510,7 @@
 			)
 		)
 		(property "Value" "PTT"
-			(at 48.768 110.49 0)
+			(at 48.26 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3513,7 +3620,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.768 100.33 0)
+			(at 48.26 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3614,7 +3721,7 @@
 		(dnp no)
 		(uuid "e2eb4135-bd8c-4676-b57a-ddab2c21cf79")
 		(property "Reference" "J11"
-			(at 123.444 69.342 0)
+			(at 123.19 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3624,7 +3731,7 @@
 			)
 		)
 		(property "Value" "Keyboard"
-			(at 123.19 71.7437 0)
+			(at 123.19 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3814,7 +3921,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.768 104.14 0)
+			(at 48.26 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3915,7 +4022,7 @@
 		(dnp no)
 		(uuid "f35a640f-c74e-4457-8db7-ade0016a3c55")
 		(property "Reference" "Q5"
-			(at 152.273 94.0378 0)
+			(at 152.4 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3926,7 +4033,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 152.273 96.4621 0)
+			(at 152.4 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3937,7 +4044,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 152.4 97.155 0)
+			(at 152.4 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -8,7 +8,6 @@
 		(title "VHF/UHF handheld")
 		(date "2026-12-01")
 		(rev "D")
-		(company "")
 	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
@@ -997,135 +996,6 @@
 						)
 					)
 					(number "TN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x01"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x01"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x01_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3298,7 +3168,7 @@
 	)
 	(text_box "ADC V_{ref} = 1.8 V\nWith 10 kΩ potentiometer and\n15 kΩ resistor this means a\nrange of 0-1.32 V."
 		(exclude_from_sim no)
-		(at 102.235 86.36 0)
+		(at 101.6 86.36 0)
 		(size 32.385 13.335)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3318,7 +3188,7 @@
 	)
 	(text_box "Original Retevis C62 PCB has these mounting holes:\n  8× M2\n  2× M2.5\n\nOur new PCB will have:\n  8× M2\n\nTwo M2.5 were removed due to conflict with the SoM."
 		(exclude_from_sim no)
-		(at 44.45 36.195 0)
+		(at 44.45 35.56 0)
 		(size 29.21 26.035)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -4056,16 +3926,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 62.23) (xy 129.54 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c33a85a5-2912-4673-b3a4-31f75c94e495")
-	)
-	(wire
-		(pts
 			(xy 80.01 146.05) (xy 91.44 146.05)
 		)
 		(stroke
@@ -4143,16 +4003,6 @@
 			(type default)
 		)
 		(uuid "ded4e6ae-98f3-48e7-bb99-defdced78022")
-	)
-	(wire
-		(pts
-			(xy 129.54 62.23) (xy 129.54 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1ce5a1e-d334-481a-bbdf-3b57c277d118")
 	)
 	(wire
 		(pts
@@ -4438,7 +4288,7 @@
 		)
 		(uuid "13088e9e-ca5b-4d6a-823b-e198190039d1")
 		(property "Netclass" "USB"
-			(at 68.0085 148.59 0)
+			(at 68.58 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4541,7 +4391,7 @@
 		)
 		(uuid "513db099-d473-4954-a9c4-733b9593894e")
 		(property "Netclass" "USB"
-			(at 89.5985 149.86 0)
+			(at 90.17 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4575,7 +4425,7 @@
 		(dnp no)
 		(uuid "04832bb2-41c9-4173-9f54-2e1c0822c985")
 		(property "Reference" "R49"
-			(at 93.472 101.854 0)
+			(at 93.98 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4585,7 +4435,7 @@
 			)
 		)
 		(property "Value" "15k"
-			(at 93.472 103.886 0)
+			(at 93.98 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5022,7 +4872,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 77.7931 0)
+			(at 91.44 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5177,7 +5027,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 186.69 87.376 0)
+			(at 186.69 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5243,7 +5093,7 @@
 		(dnp no)
 		(uuid "272a1435-b033-4922-b4f9-44330f4829bf")
 		(property "Reference" "D8"
-			(at 178.816 111.76 0)
+			(at 179.07 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5253,7 +5103,7 @@
 			)
 		)
 		(property "Value" "RB751S40"
-			(at 178.816 113.792 0)
+			(at 179.07 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5421,7 +5271,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.137 165.6842 0)
+			(at 80.01 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5488,7 +5338,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a548103-dae1-42f9-a7d3-95d5e3f8da71")
 		(property "Reference" "H2"
-			(at 48.26 77.4699 0)
+			(at 48.26 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5499,7 +5349,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 43.18 76.2001 0)
+			(at 43.18 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5611,7 +5461,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 124.587 118.6942 0)
+			(at 124.46 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5678,7 +5528,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c9b46d0-b3af-47e2-9308-d42c4f2b706b")
 		(property "Reference" "H4"
-			(at 57.15 77.4699 0)
+			(at 57.15 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5689,7 +5539,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 52.07 76.2001 0)
+			(at 52.07 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5880,7 +5730,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.34 101.5999 90)
+			(at 180.34 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5958,7 +5808,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.0212 142.113 90)
+			(at 68.58 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6026,7 +5876,7 @@
 		(fields_autoplaced yes)
 		(uuid "705579d7-9095-49de-9066-cd7451eb2759")
 		(property "Reference" "H7"
-			(at 74.93 67.3099 0)
+			(at 74.93 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6037,7 +5887,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 74.93 68.5799 0)
+			(at 74.93 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +5988,7 @@
 		(dnp no)
 		(uuid "85caa361-8ada-4d52-8e87-55dcaa92682a")
 		(property "Reference" "R51"
-			(at 187.96 111.506 90)
+			(at 187.96 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6148,7 +5998,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 187.96 113.792 90)
+			(at 187.96 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6284,7 +6134,7 @@
 		(fields_autoplaced yes)
 		(uuid "8669d2be-f981-4475-88d6-a1694ca8a120")
 		(property "Reference" "H10"
-			(at 83.82 77.4699 0)
+			(at 83.82 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6295,7 +6145,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 78.74 76.2001 0)
+			(at 78.74 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6474,7 +6324,7 @@
 		(dnp no)
 		(uuid "a17f1943-1de6-4d13-810e-5f37a8425c6d")
 		(property "Reference" "R48"
-			(at 171.45 111.506 90)
+			(at 171.45 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6484,7 +6334,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 171.45 113.792 90)
+			(at 171.45 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6619,7 +6469,7 @@
 		(dnp no)
 		(uuid "a2f039ae-b8a7-405c-afa1-f0b0112f2fa0")
 		(property "Reference" "SW2"
-			(at 112.268 104.14 0)
+			(at 111.76 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6629,7 +6479,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 118.872 104.14 0)
+			(at 119.38 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6661,7 +6511,7 @@
 			)
 		)
 		(property "Description" "Potentiometer with a SPST switch."
-			(at 115.824 117.348 0)
+			(at 115.57 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,7 +6591,7 @@
 		(dnp no)
 		(uuid "a812fc2d-c416-48a4-8871-988f7c3d7c3a")
 		(property "Reference" "R3"
-			(at 188.1887 96.1585 0)
+			(at 187.96 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6752,7 +6602,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 188.1887 93.3834 0)
+			(at 187.96 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6889,7 +6739,7 @@
 		(fields_autoplaced yes)
 		(uuid "a9dc2372-e9ef-43a0-a55a-fa369065d597")
 		(property "Reference" "H8"
-			(at 74.93 77.4699 0)
+			(at 74.93 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6900,7 +6750,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 69.85 76.2001 0)
+			(at 69.85 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7002,7 +6852,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2828746-187a-494e-a555-8cf7576ae619")
 		(property "Reference" "J13"
-			(at 198.755 82.8845 0)
+			(at 198.12 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7012,7 +6862,7 @@
 			)
 		)
 		(property "Value" "2.5mm"
-			(at 198.755 80.4602 0)
+			(at 198.12 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7123,7 +6973,7 @@
 		(dnp no)
 		(uuid "b35638a2-9176-4c56-b5cc-32aecd3cfc6a")
 		(property "Reference" "R50"
-			(at 180.594 72.898 90)
+			(at 180.34 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7133,7 +6983,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 185.928 72.898 90)
+			(at 185.42 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7269,7 +7119,7 @@
 		(fields_autoplaced yes)
 		(uuid "b82838b5-d5d9-4cfd-b177-1adceb671558")
 		(property "Reference" "FB3"
-			(at 64.7192 129.1039 90)
+			(at 64.77 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7279,7 +7129,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 64.7192 131.5282 90)
+			(at 64.77 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7289,7 +7139,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 64.77 137.668 90)
+			(at 64.77 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7414,7 +7264,7 @@
 		(dnp no)
 		(uuid "b9277d96-a76b-4c2e-8048-ef213fbb0d8e")
 		(property "Reference" "U8"
-			(at 84.074 158.242 0)
+			(at 83.82 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7424,7 +7274,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 87.376 160.528 0)
+			(at 87.63 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7582,7 +7432,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 39.497 180.9242 0)
+			(at 39.37 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7649,7 +7499,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdabcb63-88fd-49c9-9d5d-fe3a41024ed9")
 		(property "Reference" "H6"
-			(at 66.04 77.4699 0)
+			(at 66.04 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7660,7 +7510,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 60.96 76.2001 0)
+			(at 60.96 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +7612,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0977086-f22f-4eb0-a825-90c76777bc2a")
 		(property "Reference" "H9"
-			(at 83.82 67.3099 0)
+			(at 83.82 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7773,7 +7623,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 83.82 68.5799 0)
+			(at 83.82 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7886,7 +7736,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 96.52 93.6569 0)
+			(at 96.52 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7942,84 +7792,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 64.77 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c77deaad-b217-4915-82c3-c191991bbe5e")
-		(property "Reference" "#PWR055"
-			(at 129.54 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08c0898f-6ab3-4e92-9b5c-be926c778805")
-		)
-		(instances
-			(project "vhf-uhf-handheld"
-				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/5f168690-b6ac-4b3d-aad0-4e97277dc85d"
-					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 189.23 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -8042,7 +7814,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 84.1431 0)
+			(at 189.23 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8108,7 +7880,7 @@
 		(dnp no)
 		(uuid "d16116cb-89f1-4076-8aff-ac24bd95e45a")
 		(property "Reference" "C60"
-			(at 82.804 110.744 0)
+			(at 82.55 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8119,7 +7891,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 81.788 113.0554 0)
+			(at 81.28 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8141,7 +7913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.168 153.416 0)
+			(at 73.66 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8256,7 +8028,7 @@
 		(fields_autoplaced yes)
 		(uuid "d16c66cf-e631-4d45-9821-eac2533ccb43")
 		(property "Reference" "#FLG09"
-			(at 80.01 131.445 0)
+			(at 80.01 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8333,7 +8105,7 @@
 		(dnp no)
 		(uuid "e02f476f-2afd-42c3-83e9-e57308bf91ef")
 		(property "Reference" "J12"
-			(at 42.0878 129.1082 0)
+			(at 41.91 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8343,7 +8115,7 @@
 			)
 		)
 		(property "Value" "USB_C"
-			(at 42.0878 131.4196 0)
+			(at 41.91 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8524,7 +8296,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee63088b-c70b-480f-b95f-11a62775c2a4")
 		(property "Reference" "H5"
-			(at 66.04 67.3099 0)
+			(at 66.04 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8535,7 +8307,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 66.04 68.5799 0)
+			(at 66.04 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8625,117 +8397,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 137.16 62.23 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efd5df56-e1f6-4f01-aea0-af7da66ee0ce")
-		(property "Reference" "J3"
-			(at 137.16 56.8155 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND spring"
-			(at 137.16 59.2398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 137.16 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "79a71394-e625-43b0-9c14-5e01a45a0161")
-		)
-		(instances
-			(project "vhf-uhf-handheld"
-				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/5f168690-b6ac-4b3d-aad0-4e97277dc85d"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Audio:AudioJack3_SwitchTR")
 		(at 196.85 106.68 180)
 		(unit 1)
@@ -8748,7 +8409,7 @@
 		(fields_autoplaced yes)
 		(uuid "f8e2e687-4a15-4e91-b214-8df4e276ee8d")
 		(property "Reference" "J14"
-			(at 198.755 114.6345 0)
+			(at 198.12 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8758,7 +8419,7 @@
 			)
 		)
 		(property "Value" "3.5mm"
-			(at 198.755 112.2102 0)
+			(at 198.12 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

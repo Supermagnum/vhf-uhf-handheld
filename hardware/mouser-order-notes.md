@@ -12,6 +12,6 @@ Button dome: https://www.aliexpress.com/item/33001419494.html
 Jack 2.5 mm: https://www.aliexpress.com/item/32819180069.html
 Jack 3.5 mm: https://www.aliexpress.com/item/33021730474.html
 Switch/volume: https://www.aliexpress.com/item/1005005183231967.html
-Battery connector: https://www.jbl-ec.com/bt-003be-3-way-spring-battery-connector-4-1mm-pitch-smt-product/
+Battery connector: Amass XT30PW-F (PCB female horizontal) for 2S LiPo / LP713580; mate with XT30 male on pack leads
 SMA connector: 650185 @ https://detail.1688.com/offer/990734696443.html
 Display: ???

@@ -26,6 +26,8 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 | RF / PA monitor | TI MSPM0L1304 (shared circuit with SDR-repeater; replaces ADS1118) |
 | Wi-Fi / Bluetooth | Murata Type 2EL (LBES5PL2EL, NXP IW612) |
 
+USDHC2 (SDIO to U15) must stay at 3.3 V I/O: in the device tree, keep the SDIO bus at 3.3 V and do not allow 1.8 V signalling (U15 SD_VIO = +3V3).
+
 The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, dual-PA match) are listed in the spec section 9.
 
 ## RF / PA monitor (MSPM0L1304)

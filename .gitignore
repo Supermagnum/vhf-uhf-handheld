@@ -5,12 +5,20 @@
 *~
 
 # Local KiCad backups and caches
-hardware-backup-*/
+backups/
 **/backups/
+*-backups/
+**/vhf-uhf-handheld-backups/
+hardware-backup-*/
+*.before-restore*
+*corrupted-before-restore*
 **/fp-info-cache
 **/#auto_saved_files#
 *.kicad_prl
-*-backups/
+
+# Local schematic edit helpers (not part of the design)
+hardware/scripts/
+**/scripts/
 
 # Build outputs (keep exported schematics PDFs under hardware/schematics/)
 hardware/build/

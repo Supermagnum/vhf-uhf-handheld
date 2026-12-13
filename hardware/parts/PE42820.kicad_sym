@@ -1,7 +1,7 @@
 (kicad_symbol_lib
 	(version 20231120)
 	(generator "kicad_symbol_editor")
-	(symbol "PE42820"
+(symbol "PE42820"
 		(pin_names
 			(offset 0.254)
 		)
@@ -11,7 +11,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 13.97 0)
+			(at 16.51 14.9608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21,7 +21,7 @@
 			)
 		)
 		(property "Value" "PE42820"
-			(at 0 -13.97 0)
+			(at 17.526 12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109,8 +109,8 @@
 		)
 		(symbol "PE42820_0_1"
 			(rectangle
-				(start -10.16 10.16)
-				(end 10.16 -10.16)
+				(start -12.7 12.7)
+				(end 12.7 -15.24)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -130,7 +130,7 @@
 		)
 		(symbol "PE42820_1_1"
 			(pin passive line
-				(at -12.7 8.89 0)
+				(at -15.24 8.89 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -148,7 +148,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 6.35 0)
+				(at -15.24 6.35 0)
 				(length 2.54)
 				(name "RF1"
 					(effects
@@ -166,7 +166,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 3.81 0)
+				(at -15.24 3.81 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -184,7 +184,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 1.27 0)
+				(at -15.24 1.27 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -202,7 +202,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 -1.27 0)
+				(at -15.24 -1.27 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -220,7 +220,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 -3.81 0)
+				(at -15.24 -3.81 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -238,7 +238,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 -6.35 0)
+				(at -15.24 -6.35 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -256,7 +256,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 -8.89 0)
+				(at -15.24 -8.89 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -274,7 +274,7 @@
 				)
 			)
 			(pin passive line
-				(at -8.89 -12.7 90)
+				(at -10.16 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -292,7 +292,7 @@
 				)
 			)
 			(pin passive line
-				(at -6.35 -12.7 90)
+				(at -7.62 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -310,7 +310,7 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 -12.7 90)
+				(at -5.08 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -327,10 +327,9 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -1.27 -12.7 90)
+			(pin passive line
+				(at -2.54 -17.78 90)
 				(length 2.54)
-				(hide yes)
 				(name "VDD"
 					(effects
 						(font
@@ -347,7 +346,7 @@
 				)
 			)
 			(pin input line
-				(at 1.27 -12.7 90)
+				(at 0 -17.78 90)
 				(length 2.54)
 				(name "V1"
 					(effects
@@ -365,7 +364,7 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 -12.7 90)
+				(at 2.54 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -383,7 +382,7 @@
 				)
 			)
 			(pin passive line
-				(at 6.35 -12.7 90)
+				(at 5.08 -17.78 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -401,7 +400,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 -12.7 90)
+				(at 7.62 -17.78 90)
 				(length 2.54)
 				(name "VSS_EXT"
 					(effects
@@ -419,7 +418,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 -8.89 180)
+				(at 15.24 -8.89 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -437,7 +436,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 -6.35 180)
+				(at 15.24 -6.35 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -455,7 +454,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 -3.81 180)
+				(at 15.24 -3.81 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -473,7 +472,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 -1.27 180)
+				(at 15.24 -1.27 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -491,7 +490,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 1.27 180)
+				(at 15.24 1.27 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -509,7 +508,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 3.81 180)
+				(at 15.24 3.81 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -527,7 +526,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 6.35 180)
+				(at 15.24 6.35 180)
 				(length 2.54)
 				(name "RF2"
 					(effects
@@ -545,7 +544,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 8.89 180)
+				(at 15.24 8.89 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -563,7 +562,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 12.7 270)
+				(at 8.89 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -581,7 +580,7 @@
 				)
 			)
 			(pin passive line
-				(at 6.35 12.7 270)
+				(at 6.35 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -599,7 +598,7 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 12.7 270)
+				(at 3.81 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -617,7 +616,7 @@
 				)
 			)
 			(pin passive line
-				(at 1.27 12.7 270)
+				(at 1.27 15.24 270)
 				(length 2.54)
 				(name "RFC"
 					(effects
@@ -635,7 +634,7 @@
 				)
 			)
 			(pin passive line
-				(at -1.27 12.7 270)
+				(at -1.27 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -653,7 +652,7 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 12.7 270)
+				(at -3.81 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -671,7 +670,7 @@
 				)
 			)
 			(pin passive line
-				(at -6.35 12.7 270)
+				(at -6.35 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -689,7 +688,7 @@
 				)
 			)
 			(pin passive line
-				(at -8.89 12.7 270)
+				(at -8.89 15.24 270)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -707,10 +706,9 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -15.24 90)
+				(at 10.16 -17.78 90)
 				(length 2.54)
-				(hide yes)
-				(name "EP"
+				(name "GND"
 					(effects
 						(font
 							(size 1.016 1.016)

@@ -478,190 +478,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EMI_Shields:Shield_Wurth_36907406S"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SH"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Shield_Wurth_36907406S"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/36907406S.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Wurth 36907406S EMI shield"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Wurth"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "36907406S"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "9.75mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "shield can EMI RF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Shield_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Shield_Wurth_36907406S_0_1"
-				(rectangle
-					(start -3.81 3.81)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -2.54 2.54)
-					(end 2.54 -1.27)
-					(stroke
-						(width 0.1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 -0.635)
-					)
-					(stroke
-						(width 0.1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Shield_Wurth_36907406S_1_1"
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:BSS138"
 			(pin_names
 				(offset 0)
@@ -1317,7 +1133,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Parts:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias"
+			(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias"
 				(at 4.572 -13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2238,7 +2054,7 @@
 	)
 	(text "VHF input match, look in the readme"
 		(exclude_from_sim no)
-		(at 100.838 135.128 0)
+		(at 100.33 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3297,16 +3113,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 146.05) (xy 154.94 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e91234d6-906a-444f-87e3-5bee0ff7850b")
-	)
-	(wire
-		(pts
 			(xy 118.11 92.71) (xy 118.11 93.98)
 		)
 		(stroke
@@ -3397,7 +3203,7 @@
 		)
 		(uuid "32a37718-368d-4fc3-81d1-e1554e4f23c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.39 113.03 0)
+			(at 90.17 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3421,7 +3227,7 @@
 		)
 		(uuid "a7f11ce4-4fc6-486e-93fe-30d97c9806aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.1033 113.03 0)
+			(at 215.9 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3445,7 +3251,7 @@
 		)
 		(uuid "e88936da-a0a0-4407-9618-de1d5e0d869c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.1972 109.22 0)
+			(at 53.34 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3537,7 +3343,7 @@
 		)
 		(uuid "34bdff90-f25f-4638-965d-befb1cb1ed6d")
 		(property "Netclass" "RF_50"
-			(at 206.756 114.046 0)
+			(at 207.01 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3572,7 +3378,7 @@
 		)
 		(uuid "3bf83f18-a8db-4781-b6b0-ac6537e76761")
 		(property "Netclass" "RF_50"
-			(at 113.7285 110.49 0)
+			(at 114.3 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3607,7 +3413,7 @@
 		)
 		(uuid "7c32c40b-b75c-4f03-93cb-20c0b76ce05b")
 		(property "Netclass" "RF_50"
-			(at 123.8885 110.49 0)
+			(at 124.46 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3700,7 +3506,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR016")
 					(unit 1)
 				)
@@ -3718,8 +3524,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1473216a-8182-4b87-bca6-a4f02cc533cc")
-		(property "Reference" "Q204"
-			(at 87.884 104.648 0)
+		(property "Reference" "Q203"
+			(at 87.63 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3730,7 +3536,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 87.884 107.0723 0)
+			(at 87.63 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3741,7 +3547,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 87.63 111.125 0)
+			(at 87.63 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3853,8 +3659,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "Q204"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "Q203")
 					(unit 1)
 				)
 			)
@@ -3871,8 +3677,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19fe05fe-eda0-4f69-8a43-135a6755cb78")
-		(property "Reference" "R207"
-			(at 112.776 93.218 0)
+		(property "Reference" "R206"
+			(at 113.03 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3882,7 +3688,7 @@
 			)
 		)
 		(property "Value" "22k"
-			(at 112.776 95.758 0)
+			(at 113.03 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3892,7 +3698,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 110.998 93.98 90)
+			(at 110.49 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,8 +3804,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "R207"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "R206")
 					(unit 1)
 				)
 			)
@@ -4016,8 +3822,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "218cdcb3-ab1f-4ef4-9cf3-110b0c474070")
-		(property "Reference" "L207"
-			(at 163.83 99.568 0)
+		(property "Reference" "L206"
+			(at 163.83 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4028,7 +3834,7 @@
 			)
 		)
 		(property "Value" "56nH"
-			(at 163.83 107.9499 0)
+			(at 163.83 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4167,8 +3973,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L207"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L206")
 					(unit 1)
 				)
 			)
@@ -4245,7 +4051,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -4276,7 +4082,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 162.56 69.5269 0)
+			(at 162.56 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4323,7 +4129,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -4342,8 +4148,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "386c78c5-485f-4256-81fc-f6a1b1718259")
-		(property "Reference" "R208"
-			(at 120.142 58.4778 0)
+		(property "Reference" "R207"
+			(at 120.65 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4354,7 +4160,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 120.142 60.9021 0)
+			(at 120.65 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4365,7 +4171,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 123.698 59.69 90)
+			(at 123.19 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4471,8 +4277,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "R208"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "R207")
 					(unit 1)
 				)
 			)
@@ -4490,8 +4296,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45358ab2-51fc-4442-9de6-74f95797363f")
-		(property "Reference" "C220"
-			(at 159.258 116.84 0)
+		(property "Reference" "C219"
+			(at 158.75 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4502,7 +4308,7 @@
 			)
 		)
 		(property "Value" "180p"
-			(at 159.258 119.38 0)
+			(at 158.75 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4513,7 +4319,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 163.5252 114.3 0)
+			(at 163.83 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4641,8 +4447,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C220"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C219")
 					(unit 1)
 				)
 			)
@@ -4659,8 +4465,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "482bc0d2-5f77-4650-9a82-4ff4af4879e1")
-		(property "Reference" "C227"
-			(at 196.85 106.934 90)
+		(property "Reference" "C226"
+			(at 196.85 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4670,7 +4476,7 @@
 			)
 		)
 		(property "Value" "30p"
-			(at 196.85 109.474 90)
+			(at 196.85 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4680,7 +4486,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 200.66 112.0648 0)
+			(at 200.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4808,84 +4614,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C227"
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EMI_Shields:Shield_Wurth_36907406S")
-		(at 154.94 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48539aad-2e19-41ee-a4e5-78a889e4d017")
-		(property "Reference" "SH202"
-			(at 154.94 136.144 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Shield_Wurth_36907406S"
-			(at 154.94 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EMI_Shields:Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm"
-			(at 154.94 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI shield can 44.37x44.37mm — VHF PA+match (~40x35mm est.)"
-			(at 154.94 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad08752d-4cdb-439f-934e-5e23eb048c00")
-		)
-		(instances
-			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "SH202"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C226")
 					(unit 1)
 				)
 			)
@@ -4903,8 +4633,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b8f55d2-dfff-42a4-8dea-b31ae4e9d95e")
-		(property "Reference" "R206"
-			(at 71.882 113.0878 0)
+		(property "Reference" "R205"
+			(at 72.39 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4915,7 +4645,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 71.882 115.5121 0)
+			(at 72.39 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4926,7 +4656,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 75.438 114.3 90)
+			(at 74.93 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,8 +4762,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "R206"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -5050,8 +4780,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e1969bd-4393-4129-bec7-5d9076260ae6")
-		(property "Reference" "L208"
-			(at 175.768 109.22 90)
+		(property "Reference" "L207"
+			(at 175.26 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5061,7 +4791,7 @@
 			)
 		)
 		(property "Value" "4.7nH"
-			(at 175.768 111.252 90)
+			(at 175.26 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5210,8 +4940,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L208"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L207")
 					(unit 1)
 				)
 			)
@@ -5228,8 +4958,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53ba74c9-3024-454d-b227-5c701ad6749f")
-		(property "Reference" "C219"
-			(at 151.13 86.3599 0)
+		(property "Reference" "C218"
+			(at 151.13 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5240,7 +4970,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 151.13 88.8999 0)
+			(at 151.13 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5251,7 +4981,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 146.3548 83.82 0)
+			(at 146.05 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5357,8 +5087,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C219"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C218")
 					(unit 1)
 				)
 			)
@@ -5388,7 +5118,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 109.22 84.7669 0)
+			(at 109.22 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5435,7 +5165,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR014")
 					(unit 1)
 				)
@@ -5453,7 +5183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ce5b563-f142-4c76-ac93-0a25e7b253e1")
-		(property "Reference" "C221"
+		(property "Reference" "C220"
 			(at 170.18 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5465,7 +5195,7 @@
 			)
 		)
 		(property "Value" "180p"
-			(at 169.164 120.65 0)
+			(at 168.91 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5476,7 +5206,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 166.6748 114.3 0)
+			(at 166.37 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,8 +5334,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C221"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C220")
 					(unit 1)
 				)
 			)
@@ -5634,7 +5364,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 81.534 0)
+			(at 113.03 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5681,7 +5411,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR015")
 					(unit 1)
 				)
@@ -5700,8 +5430,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bd1cbae-7564-47dc-ad49-05e3e567a0a4")
-		(property "Reference" "C218"
-			(at 126.238 87.63 0)
+		(property "Reference" "C217"
+			(at 125.73 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5712,7 +5442,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 126.238 90.17 0)
+			(at 125.73 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5723,7 +5453,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 122.2248 92.71 0)
+			(at 121.92 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,8 +5559,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C218"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C217")
 					(unit 1)
 				)
 			)
@@ -5848,8 +5578,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89fcc0dc-6a7a-4ac2-a4ee-2683a9efe15c")
-		(property "Reference" "Q206"
-			(at 135.89 66.0401 0)
+		(property "Reference" "Q205"
+			(at 135.89 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5860,7 +5590,7 @@
 			)
 		)
 		(property "Value" "SI23333"
-			(at 135.89 63.5001 0)
+			(at 135.89 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5871,7 +5601,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 134.62 62.865 0)
+			(at 134.62 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,8 +5702,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "Q206"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "Q205")
 					(unit 1)
 				)
 			)
@@ -5990,7 +5720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91ffe249-7254-4c79-b20f-ed85e25ac5c5")
-		(property "Reference" "C217"
+		(property "Reference" "C216"
 			(at 118.11 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,7 +5731,7 @@
 			)
 		)
 		(property "Value" "33p"
-			(at 118.11 108.966 90)
+			(at 118.11 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6011,7 +5741,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 121.92 112.0648 0)
+			(at 121.92 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6117,8 +5847,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C217"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C216")
 					(unit 1)
 				)
 			)
@@ -6135,8 +5865,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9451f58f-bd69-45ef-a434-2ef089960e45")
-		(property "Reference" "U202"
-			(at 129.54 120.904 0)
+		(property "Reference" "U201"
+			(at 129.54 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6146,7 +5876,7 @@
 			)
 		)
 		(property "Value" "GRF5604"
-			(at 149.606 120.904 0)
+			(at 149.86 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6156,7 +5886,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias"
-			(at 151.892 126.492 0)
+			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6167,7 +5897,7 @@
 			)
 		)
 		(property "Datasheet" "https://eu.mouser.com/datasheet/2/777/GRF5604DS-3450031.pdf"
-			(at 152.908 123.952 0)
+			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,7 +5908,7 @@
 			)
 		)
 		(property "Description" "High Efficiency 6 Watt Power Amplifier, 100 to 600 MHz"
-			(at 152.654 129.032 0)
+			(at 152.4 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,8 +6037,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "U202"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -6338,7 +6068,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 132.08 49.2069 0)
+			(at 132.08 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6385,7 +6115,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR018")
 					(unit 1)
 				)
@@ -6403,8 +6133,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5829b41-9540-48cb-8bd9-7f9b9291a914")
-		(property "Reference" "L206"
-			(at 163.83 105.4099 0)
+		(property "Reference" "L205"
+			(at 163.83 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6415,7 +6145,7 @@
 			)
 		)
 		(property "Value" "56nH"
-			(at 163.576 101.346 0)
+			(at 163.83 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6554,8 +6284,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L206"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L205")
 					(unit 1)
 				)
 			)
@@ -6584,7 +6314,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 99.314 0)
+			(at 120.65 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6631,7 +6361,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR017")
 					(unit 1)
 				)
@@ -6649,8 +6379,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abacd8bd-221d-4385-b003-8c779ecf47ab")
-		(property "Reference" "L209"
-			(at 186.944 109.22 90)
+		(property "Reference" "L208"
+			(at 186.69 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6661,7 +6391,7 @@
 			)
 		)
 		(property "Value" "20nH"
-			(at 135.128 87.122 0)
+			(at 134.62 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6767,8 +6497,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L209"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L208")
 					(unit 1)
 				)
 			)
@@ -6785,8 +6515,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aec91e61-5a69-40ec-bb76-67059638bdf0")
-		(property "Reference" "C216"
-			(at 115.316 87.63 0)
+		(property "Reference" "C215"
+			(at 115.57 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6797,7 +6527,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 115.316 90.17 0)
+			(at 115.57 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6808,7 +6538,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 119.0752 92.71 0)
+			(at 119.38 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6914,8 +6644,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C216"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C215")
 					(unit 1)
 				)
 			)
@@ -6992,86 +6722,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 154.94 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bcc936fc-9424-40e1-acfd-b946c73f8138")
-		(property "Reference" "#PWR021"
-			(at 154.94 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1246823-f2ee-4de8-8748-4266f447216c")
-		)
-		(instances
-			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7089,8 +6741,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf42fb9d-a2bb-480e-8df6-b4e3ff60152c")
-		(property "Reference" "C224"
-			(at 181.61 116.078 0)
+		(property "Reference" "C223"
+			(at 181.61 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7101,7 +6753,7 @@
 			)
 		)
 		(property "Value" "180p"
-			(at 182.372 120.65 0)
+			(at 182.88 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7112,7 +6764,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 183.8452 114.3 0)
+			(at 184.15 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7240,8 +6892,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C224"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C223")
 					(unit 1)
 				)
 			)
@@ -7258,8 +6910,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c24abfac-4501-4b25-928b-806cf0dfcd0f")
-		(property "Reference" "C226"
-			(at 191.262 116.84 0)
+		(property "Reference" "C225"
+			(at 191.77 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7270,7 +6922,7 @@
 			)
 		)
 		(property "Value" "20p"
-			(at 191.262 119.38 0)
+			(at 191.77 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7281,7 +6933,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 186.9948 114.3 0)
+			(at 186.69 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7409,8 +7061,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C226"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C225")
 					(unit 1)
 				)
 			)
@@ -7439,7 +7091,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 92.456 0)
+			(at 144.78 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7486,7 +7138,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR020")
 					(unit 1)
 				)
@@ -7505,8 +7157,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4c4a1ef-8027-44d0-a4e0-25104c9c67be")
-		(property "Reference" "C225"
-			(at 190.5 86.3599 0)
+		(property "Reference" "C224"
+			(at 190.5 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7517,7 +7169,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 190.5 88.8999 0)
+			(at 190.5 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7528,7 +7180,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 187.6552 91.44 0)
+			(at 187.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7634,8 +7286,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C225"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C224")
 					(unit 1)
 				)
 			)
@@ -7652,8 +7304,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c69b16ab-3c19-41d4-b311-cfd11202d80b")
-		(property "Reference" "C223"
-			(at 180.34 86.3599 0)
+		(property "Reference" "C222"
+			(at 180.34 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7664,7 +7316,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 180.34 88.8999 0)
+			(at 180.34 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7675,7 +7327,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 175.5648 83.82 0)
+			(at 175.26 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7803,8 +7455,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C223"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C222")
 					(unit 1)
 				)
 			)
@@ -7822,8 +7474,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d56a9f81-d8ec-4be5-bc0b-3b082d854cbf")
-		(property "Reference" "C222"
-			(at 167.64 86.3599 0)
+		(property "Reference" "C221"
+			(at 167.64 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7834,7 +7486,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 167.64 88.8999 0)
+			(at 167.64 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7845,7 +7497,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 172.4152 83.82 0)
+			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,8 +7603,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C222"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C221")
 					(unit 1)
 				)
 			)
@@ -7970,8 +7622,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e16b5a3d-56ce-4059-abcb-8639c622426b")
-		(property "Reference" "L205"
-			(at 114.3 116.8399 0)
+		(property "Reference" "L204"
+			(at 114.3 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7982,7 +7634,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 114.3 119.3799 0)
+			(at 114.3 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8099,8 +7751,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L205"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L204")
 					(unit 1)
 				)
 			)
@@ -8117,8 +7769,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e26ca718-63b8-4123-b927-cad9f46606a6")
-		(property "Reference" "R209"
-			(at 128.27 74.9299 0)
+		(property "Reference" "R208"
+			(at 128.27 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,7 +7781,7 @@
 			)
 		)
 		(property "Value" "1k96"
-			(at 128.27 77.4699 0)
+			(at 128.27 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8140,7 +7792,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 129.032 76.2 90)
+			(at 129.54 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,8 +7898,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "R209"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "R208")
 					(unit 1)
 				)
 			)
@@ -8264,8 +7916,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9c5562e-747d-4f88-8ab5-717d02114456")
-		(property "Reference" "L210"
-			(at 187.706 106.68 90)
+		(property "Reference" "L209"
+			(at 187.96 106.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8276,7 +7928,7 @@
 			)
 		)
 		(property "Value" "33nH"
-			(at 185.928 111.252 90)
+			(at 185.42 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8425,8 +8077,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "L210"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "L209")
 					(unit 1)
 				)
 			)
@@ -8503,85 +8155,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 138.43 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f190d049-2736-438e-a126-dc4f6e0d1aec")
-		(property "Reference" "#FLG04"
-			(at 138.43 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 136.144 93.726 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 138.43 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 138.43 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea8d5b35-34e9-4ded-a5a7-76fe81fc61a0")
-		)
-		(instances
-			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -8599,8 +8174,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3c4255d-04fd-4984-a4b5-6f13f0c8b4bb")
-		(property "Reference" "R210"
-			(at 135.89 74.9299 0)
+		(property "Reference" "R209"
+			(at 135.89 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8611,7 +8186,7 @@
 			)
 		)
 		(property "Value" "6k04"
-			(at 135.89 77.216 0)
+			(at 135.89 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8622,7 +8197,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 135.128 76.2 90)
+			(at 134.62 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8728,8 +8303,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "R210"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "R209")
 					(unit 1)
 				)
 			)
@@ -8747,8 +8322,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9cb0f12-8e5e-4552-b36c-0b6cec66774a")
-		(property "Reference" "Q205"
-			(at 115.697 69.9078 0)
+		(property "Reference" "Q204"
+			(at 115.57 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8759,7 +8334,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 115.697 72.3321 0)
+			(at 115.57 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8770,7 +8345,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 115.57 73.025 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8882,8 +8457,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "Q205"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "Q204")
 					(unit 1)
 				)
 			)
@@ -8912,7 +8487,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 124.714 0)
+			(at 82.55 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8959,7 +8534,7 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
 					(reference "#PWR013")
 					(unit 1)
 				)
@@ -8977,7 +8552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb6fe5df-1c8f-4bf3-8f3f-a05ad4f0d8f1")
-		(property "Reference" "C215"
+		(property "Reference" "C214"
 			(at 107.95 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8988,7 +8563,7 @@
 			)
 		)
 		(property "Value" "33p"
-			(at 107.95 108.966 90)
+			(at 107.95 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8998,7 +8573,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 111.76 112.0648 0)
+			(at 111.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9104,8 +8679,8 @@
 		)
 		(instances
 			(project "vhf-uhf-handheld"
-				(path "/e47f591f-8c53-4d9a-afaa-5a9aa8d9a460/a7c3e91d-2b4f-4e8a-9c1d-5f6e7a8b9c0d"
-					(reference "C215"
+				(path "/73efc1fc-21f6-4aef-9f73-508fe18fa32e/49cdaab2-1797-432e-b472-b5fba8af0490"
+					(reference "C214")
 					(unit 1)
 				)
 			)

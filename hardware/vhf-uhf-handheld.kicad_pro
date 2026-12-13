@@ -553,6 +553,25 @@
         "via_drill": 0.3
       },
       {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF_50",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 12
+      },
+      {
         "clearance": 0.2,
         "diff_pair_gap": 0.1,
         "diff_pair_width": 0.165,
@@ -564,6 +583,25 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.4,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "high-power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 12
       }
     ],
     "meta": {
@@ -571,6 +609,9 @@
     },
     "net_colors": {},
     "netclass_assignments": {
+      "+5V": [
+        "high-power"
+      ],
       "/Connectors/USB_DN": [
         "USB"
       ],
@@ -583,47 +624,68 @@
       "/Connectors/xUDP": [
         "USB"
       ],
-      "/RF/ATT_IN_OUT": [
-        "RF"
-      ],
-      "/RF/RF_IN": [
-        "RF"
-      ],
       "/RF/RF_IN_ATT": [
         "RF"
       ],
-      "/RF/RF_OUT": [
-        "RF"
+      "Net-(C200-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C202-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C205-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C209-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C214-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C216-Pad2)": [
+        "RF_50"
       ],
       "Net-(C52-Pad2)": [
         "RF"
       ],
-      "Net-(C54-Pad2)": [
-        "RF"
+      "PA_UHF_IN": [
+        "RF_50"
       ],
-      "Net-(C55-Pad1)": [
-        "RF"
+      "PA_UHF_OUT": [
+        "RF_50"
       ],
-      "Net-(C56-Pad2)": [
-        "RF"
+      "PA_VHF_IN": [
+        "RF_50"
       ],
-      "Net-(FL1-IN)": [
-        "RF"
+      "PA_VHF_OUT": [
+        "RF_50"
       ],
-      "Net-(FL1-OUT)": [
-        "RF"
+      "RF-antenna": [
+        "RF_50"
       ],
-      "Net-(IC1-RFI)": [
-        "RF"
+      "RF1": [
+        "RF_50"
       ],
-      "Net-(U9-RF1)": [
-        "RF"
+      "RF2": [
+        "RF_50"
       ],
-      "Net-(U9-RF2)": [
-        "RF"
+      "RFC": [
+        "RF_50"
       ],
-      "Net-(U9-RF3)": [
-        "RF"
+      "RF_IN": [
+        "RF_50"
+      ],
+      "RF_OUT": [
+        "RF_50"
+      ],
+      "UHF": [
+        "RF_50"
+      ],
+      "VHF": [
+        "RF_50"
+      ],
+      "VHF{slash}UHF-OUT": [
+        "RF_50"
       ]
     },
     "netclass_patterns": [
@@ -883,7 +945,7 @@
         "uuid": "73efc1fc-21f6-4aef-9f73-508fe18fa32e"
       }
     ],
-    "used_designators": "#FLG4,TP17-22",
+    "used_designators": "#FLG4,#PWR26,#PWR74,TP17-22",
     "variants": []
   },
   "sheets": [
@@ -924,8 +986,24 @@
       "GNSS"
     ],
     [
+      "834e838f-6914-4bda-ad52-a313648f1b12",
+      "RF switching"
+    ],
+    [
+      "49cdaab2-1797-432e-b472-b5fba8af0490",
+      "RF power amp VHF"
+    ],
+    [
       "a7c3e91d-4b2f-4e8a-9c1d-5f6e8a2b3c4d",
       "WiFi-BT"
+    ],
+    [
+      "ffc48020-488a-49c4-8f50-4ad08b02c46e",
+      "RF power amp UHF"
+    ],
+    [
+      "c81d00c1-fa4a-4429-8ed1-e0b134474e85",
+      "Filters and antenna"
     ]
   ],
   "text_variables": {},

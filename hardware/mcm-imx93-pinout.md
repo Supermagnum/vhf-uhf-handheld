@@ -111,7 +111,7 @@ available mux function as a reference, not a requirement to configure it.
 | TPM3_CH3        | GPIO2_IO[24]    | Pin 99  | LCD_PWM                | 3.3V        | MX93_PAD_GPIO_IO24__TPM3_CH3          |
 | SAI3_MCLK       | GPIO2_IO[17]    | Pin 100 | NC (SAI3_MCLK)         | 3.3V        | MX93_PAD_GPIO_IO17__SAI3_MCLK         |
 | SAI3_TX_BCLK    | GPIO2_IO[16]    | Pin 101 | I2S1_CLK               | 3.3V        | MX93_PAD_GPIO_IO16__SAI3_TX_BCLK      |
-| GPIO2_IO[14]    | GPIO2_IO[14]    | Pin 102 | NC                     | 3.3V        | MX93_PAD_GPIO_IO14__GPIO2_IO14        |
+| GPIO2_IO[14]    | GPIO2_IO[14]    | Pin 102 | RF_BAND_SEL            | 3.3V        | MX93_PAD_GPIO_IO14__GPIO2_IO14        |
 | GPIO2_IO[15]    | GPIO2_IO[15]    | Pin 103 | RF_SW_CTRL             | 3.3V        | MX93_PAD_GPIO_IO15__GPIO2_IO15        |
 | GPIO2_IO[13]    | GPIO2_IO[13]    | Pin 104 | RF_ATT_LE2             | 3.3V        | MX93_PAD_GPIO_IO13__GPIO2_IO13        |
 | GPIO2_IO[12]    | GPIO2_IO[12]    | Pin 105 | RF_ATT_LE1             | 3.3V        | MX93_PAD_GPIO_IO12__GPIO2_IO12        |
@@ -198,7 +198,7 @@ Existing voltage rails are unchanged.
 | Bluetooth UART | UART2_TX / UART2_RX (+ CTS/RTS GPIOs) | Type 2EL HCI UART (was NC) |
 | Bluetooth PCM | free 3.3 V GPIOs / SAI | Type 2EL PCM voice |
 | WLAN power-down | GPIO | `WL_PD_N` → Type 2EL `PDn` |
-| RF band path | GPIO | `RF_BAND_SEL` → U14 PE42820 (SDR-repeater band path) |
+| RF band path | Pin 102 `GPIO2_IO[14]` | `RF_BAND_SEL` → Design C `BAND_SEL` (PE42820 band switches) |
 | BT/Wi-Fi antenna | — | J15 Hirose U.FL-R-SMT-1(10) on ANT0 (shared) |
 
 RFIC IC1 Value is **Heimdall X1** (HT13G-M), SX1255 pin-compatible footprint retained.
