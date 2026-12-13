@@ -28,6 +28,11 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 
 USDHC2 (SDIO to U15) must stay at 3.3 V I/O: in the device tree, keep the SDIO bus at 3.3 V and do not allow 1.8 V signalling (U15 SD_VIO = +3V3).
 
+Bluetooth PCM path (open): U15 PCM_CLK, PCM_SYNC, PCM_DOUT and PCM_DIN go only to test points TP23–TP26. No SAI is free on the MCM-iMX93 (SAI1 = Heimdall I/Q, SAI3 = audio codec, SAI2 conflicts with ENET2/keyboard), so PCM is not connected to the SoC.
+- A2DP and LE Audio are not affected: their audio travels over the HCI UART (LPUART5).
+- HFP/HSP voice (SCO) normally uses PCM. Options still to decide: SCO over HCI (if supported by the NXP IW612 firmware/driver), or sharing SAI3 with the codec in TDM mode.
+- U15 PCM pins are on VIO = 1.8 V (+1V8_WIFI).
+
 The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, dual-PA match) are listed in the spec section 9.
 
 ## RF / PA monitor (MSPM0L1304)
