@@ -2,7 +2,7 @@
 
 Reference material copied from the companion [SDR-repeater](https://github.com/Supermagnum/SDR-repeater) project for the dual-band RF path used on this handheld (Design C style: PE42820 band switching, VHF elliptic LPF, UHF LFCN-490+, GRF5604 PA).
 
-These files describe the repeater module architecture. The handheld schematic adapts the antenna-side band path and filter values; it does not include the repeater backplane, coupler, or dual-PA layout unless noted in the platform spec.
+These files describe the repeater module architecture. The handheld schematic adapts the Design C band path (PE42820, dual GRF5604, filters, RDC-20-52 coupler). Planned RF/PA monitor is a shared **TI MSPM0L1304** (same circuit/firmware as the repeater), replacing the **ADS1118** in `swr-volts`; see the root [README](../../README.md#rf--pa-monitor-mspm0l1304). The repeater backplane is not part of this project.
 
 ## Markdown
 
@@ -23,7 +23,7 @@ These files describe the repeater module architecture. The handheld schematic ad
 | [pe42820ds.pdf](pe42820ds.pdf) | pSemi PE42820 RF SPDT |
 | [GRF5604DS.pdf](GRF5604DS.pdf) | Guerrilla RF GRF5604 PA |
 | [pe4312ds.pdf](pe4312ds.pdf) | pSemi PE4312 DSA |
-| [RDC-20-52-10W+.pdf](RDC-20-52-10W+.pdf) | Mini-Circuits directional coupler (repeater SWR path; not on handheld yet) |
+| [RDC-20-52-10W+.pdf](RDC-20-52-10W+.pdf) | Mini-Circuits directional coupler (SWR path; on handheld in `hardware/rf-path/swrfilters.kicad_sch`) |
 | [pe42820_s-parameters.zip](pe42820_s-parameters.zip) | PE42820 S-parameters |
 | [LFCN-490+_S2P.zip](LFCN-490+_S2P.zip) | Mini-Circuits LFCN-490+ Touchstone |
 

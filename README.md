@@ -8,6 +8,8 @@ This repository is early schematic and enclosure work. It is not a finished prod
 
 Draft platform and enclosure specification; KiCad project renamed from LinHT-hw and adjusted for the new board outline and schematic-only dual-band / Wi-Fi changes.
 
+The main PCB has **not been routed** yet. Treat `hardware/vhf-uhf-handheld.kicad_pcb` as an unrouted placeholder while the schematics are still changing.
+
 Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 
 | Item | Choice |
@@ -21,9 +23,28 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 | Battery | LP713580 2S 7.4 V 2500 mAh (7.1 × 35.0 × 80.0 mm) |
 | RFIC direction | Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) |
 | Band path | SDR-repeater Design C sheets under `hardware/rf-path/` (PE42820 U205–U208, dual GRF5604, VHF LPF, LFCN-490+) |
+| RF / PA monitor | TI MSPM0L1304 (shared circuit with SDR-repeater; replaces ADS1118) |
 | Wi-Fi / Bluetooth | Murata Type 2EL (LBES5PL2EL, NXP IW612) |
 
 The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors) and for the dual-band RF switching path that does not fit on the LinHT board. Open items (SoC mapping for BT UART/PCM and `WL_PD_N`, dual-PA match) are listed in the spec section 9.
+
+## RF / PA monitor (MSPM0L1304)
+
+A TI **MSPM0L1304** is planned as the RF/PA monitor, identical in this handheld and the [SDR-repeater](https://github.com/Supermagnum/SDR-repeater) module (same circuit, firmware and register map).
+
+- It reads forward and reverse power (Schottky detectors on the **RDC-20-52** coupler outputs `Forward_vswr` / `Reverse_vswr`) and the UHF and VHF PA temperatures (NTC thermistors), as in the repeater sheet `swr-volts.kicad_sch` (handheld sheet today: `hardware/rf-path/swr-adc.kicad_sch`, still showing the ADS1118 to be replaced).
+- Its comparator (32 ns, threshold from the internal 8-bit DAC) trips on high reverse power and disables the **GRF5604** PAs via `VSHDN` in hardware, independent of the SoC.
+- Host interface: SPI plus an `ALERT` line (**i.MX 93** in this handheld, FPGA in the repeater).
+
+These pad values keep the detector diode below its 4 V reverse rating at full power, give about 1.4 V DC at the ADC, and keep the input matched to the coupler's 50 Ω:
+
+| Board / max power | R18 / R19 (series) | R20 / R21 (shunt) | Detector peak voltage | DC to ADC | Diode reverse voltage | Size (R18/R19) |
+|---|---|---|---|---|---|---|
+| Handheld, 5 W | 20 Ω | 30 Ω | 1.59 V | ~1.4 V | ~3.0 V | 0603 |
+| Repeater, 10 W | 27 Ω | 22 Ω | 1.60 V | ~1.4 V | ~3.0 V | 0805 |
+| Repeater, 20 W | 36 Ω | 15 Ω | 1.56 V | ~1.4 V | ~3.0 V | 1206 |
+
+It replaces the **ADS1118** used in the repeater's `swr-volts` sheet.
 
 ## Repository layout
 
@@ -32,10 +53,11 @@ The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors)
 ├── LinHT-VHF-UHF-handheld-spec.md   Platform and enclosure specification
 ├── README.md
 ├── docs/rf-from-sdr-repeater/       Dual-band RF docs and datasheets (from SDR-repeater)
+├── backups/                         Local schematic/PCB backups (gitignored)
 └── hardware/                        KiCad 9/10 project
     ├── vhf-uhf-handheld.kicad_pro
     ├── vhf-uhf-handheld.kicad_sch   Root schematic (hierarchical sheets)
-    ├── vhf-uhf-handheld.kicad_pcb
+    ├── vhf-uhf-handheld.kicad_pcb   Present but not routed yet
     ├── rf.kicad_sch                 RF / Heimdall / band path
     ├── wifi-bt.kicad_sch            Murata 2EL
     ├── schematics/                  Exported PDF schematics
@@ -43,11 +65,10 @@ The chassis is sized for commercial screen/keypad parts (not Retevis C62 donors)
     │   ├── vhf-uhf-handheld_bw.pdf
     │   └── side-pcb.pdf
     ├── side-pcb/                    Side-button PCB project
-    ├── parts/                       Custom symbols and footprints
-    └── scripts/                     Schematic edit helpers
+    └── parts/                       Custom symbols and footprints
 ```
 
-Open `hardware/vhf-uhf-handheld.kicad_pro` in KiCad. Exported schematics live under `hardware/schematics/` (regenerate with the project Makefile or KiCad Plot when sheets change).
+Open `hardware/vhf-uhf-handheld.kicad_pro` in KiCad. Exported schematics live under `hardware/schematics/` (regenerate with the project Makefile or KiCad Plot when sheets change). Local helpers under `hardware/scripts/` and anything in `backups/` are gitignored.
 
 RF path notes, switch/filter write-ups and part datasheets copied from the SDR-repeater project are in [docs/rf-from-sdr-repeater/](docs/rf-from-sdr-repeater/).
 
