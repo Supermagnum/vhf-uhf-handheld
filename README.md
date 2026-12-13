@@ -21,7 +21,7 @@ Locked so far (see the [spec](LinHT-VHF-UHF-handheld-spec.md)):
 | Display | Newhaven NHD-2.4-240320AF-CSXP (40-pin 0.5 mm FFC/ZIF) |
 | Charger | BQ25792, 2S (7.4 V nominal / 8.4 V charge) |
 | Battery | LP713580 2S 7.4 V 2500 mAh (7.1 × 35.0 × 80.0 mm) |
-| RFIC direction | Heimdall X1 / HT13G-M (SX1255 pin-compatible footprint) |
+| RFIC direction | [Heimdall](https://github.com/Supermagnum/heimdall) X1 / HT13G-M (SX1255 pin-compatible footprint) |
 | Band path | SDR-repeater Design C sheets under `hardware/rf-path/` (PE42820 U205–U208, dual GRF5604, VHF LPF, LFCN-490+) |
 | RF / PA monitor | TI MSPM0L1304 (shared circuit with SDR-repeater; replaces ADS1118) |
 | Wi-Fi / Bluetooth | Murata Type 2EL (LBES5PL2EL, NXP IW612) |
